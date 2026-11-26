@@ -6,7 +6,6 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 import trashsoftware.trashSnooker.core.CuePlayType;
 import trashsoftware.trashSnooker.core.InGamePlayer;
-import trashsoftware.trashSnooker.core.cue.Cue;
 import trashsoftware.trashSnooker.core.cue.CueBrand;
 import trashsoftware.trashSnooker.util.DataLoader;
 import trashsoftware.trashSnooker.util.Util;
@@ -14,7 +13,7 @@ import trashsoftware.trashSnooker.util.Util;
 import java.util.*;
 
 public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
-    
+
     public static final double REST_NATIVE_POWER_MUL = 0.8;
 
     final double maxPowerPercentage;
@@ -32,9 +31,10 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
     final double cueSwingMag;
     final CuePlayType cuePlayType;
     public final Hand hand;
-    
-    @Nullable private Hand restUseHand;  // 架杆用哪只手
-    
+
+    @Nullable
+    private Hand restUseHand;  // 架杆用哪只手
+
     public PlayerHand(Hand hand,
                       double maxPowerPercentage,
                       double controllablePowerPercentage,
@@ -56,24 +56,24 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
         this.cuePointMuSigmaXY = cuePointMuSigmaXY;
         this.powerControl = powerControl;
         this.cuePlayType = cuePlayType;
-        
+
         cuePointMuSigmaXY[1] = Math.max(cuePointMuSigmaXY[1], 0.1);
         cuePointMuSigmaXY[3] = Math.max(cuePointMuSigmaXY[3], 0.1);
     }
-    
-    public static PlayerHand fromJson(@Nullable JSONObject json, 
-                                      @Nullable PlayerHand reference, 
-                                      double skillMul, 
+
+    public static PlayerHand fromJson(@Nullable JSONObject json,
+                                      @Nullable PlayerHand reference,
+                                      double skillMul,
                                       double powerMul) {
         if (json == null) {
             if (reference == null) {
                 throw new IllegalArgumentException("Hand object and reference cannot both be null.");
             } else {
-                
+
                 return reference.derive(reference.hand.getAnother(), skillMul, powerMul);
             }
         }
-        
+
         Hand hand = Hand.valueOf(json.getString("hand").toUpperCase(Locale.ROOT));
 
         double[] pullDtExtensionDt;
@@ -108,14 +108,14 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
             JSONArray cuePoints = json.getJSONArray("cuePoints");
             JSONArray cuePrecisions = json.getJSONArray("cuePrecisions");
             muSigma = PlayerPerson.estimateCuePoint(
-                    cuePrecisions.getDouble(0), 
+                    cuePrecisions.getDouble(0),
                     cuePrecisions.getDouble(1));
             muSigma[0] = cuePoints.getDouble(0);
             muSigma[2] = cuePoints.getDouble(1);
         } else if (reference != null) {
             muSigma = new double[]{-reference.cuePointMuSigmaXY[0],
                     reference.cuePointMuSigmaXY[1] * skillMul,
-                    reference.cuePointMuSigmaXY[2], 
+                    reference.cuePointMuSigmaXY[2],
                     reference.cuePointMuSigmaXY[3] * skillMul};
         } else {
             muSigma = new double[4];
@@ -130,11 +130,11 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
         } else {
             cuePlayType = CuePlayType.DEFAULT_PERFECT;
         }
-        
+
         if (json.has("specialAction")) {
             cuePlayType.setSpecialAction(PlayerPerson.parseSpecialAction(json.getJSONObject("specialAction")));
         }
-        
+
         try {
             PlayerHand ph = new PlayerHand(
                     hand,
@@ -154,7 +154,7 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
                     ph.restUseHand = reference.hand;
                 }
             }
-            
+
             return ph;
         } catch (NullPointerException e) {
             throw new RuntimeException("Hand json has missing values, but reference object is not provided", e);
@@ -164,14 +164,14 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
     public static PlayerHand fromJson(JSONObject json) {
         return fromJson(json, null, 1.0, 1.0);
     }
-    
+
     public JSONObject toJson() {
         JSONObject obj = new JSONObject();
         obj.put("hand", hand.name().toLowerCase(Locale.ROOT));
         obj.put("spin", getMaxSpinPercentage());
         obj.put("maxPower", getMaxPowerPercentage());
         obj.put("controllablePower", getControllablePowerPercentage());
-        
+
         if (hand == Hand.REST && restUseHand != null) {
             obj.put("useHand", restUseHand.name());
         }
@@ -190,7 +190,7 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
         });
         obj.put("cuePoints", cuePoints);
         obj.put("cuePrecisions", cuePrecisions);
-        
+
         obj.put("powerControl", getPowerControl());
 
         obj.put("cuePlayType", cuePlayType.toJsonStr());
@@ -199,10 +199,10 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
             JSONObject spe = cuePlayType.specialActionsJson();
             obj.put("specialAction", spe);
         }
-        
+
         return obj;
     }
-    
+
     public PlayerHand derive(Hand hand, double skillMul, double powerMul) {
         double ctrlPower = controllablePowerPercentage * powerMul;
         double maxPower = Math.min(ctrlPower / 0.9, 100);
@@ -212,7 +212,7 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
         cuePoint[0] = -cuePointMuSigmaXY[0];
         cuePoint[2] = cuePointMuSigmaXY[2];
         double swingMag = cueSwingMag * (cuePoint[1] / cuePointMuSigmaXY[1]);
-        
+
         return new PlayerHand(
                 hand,
                 maxPower,
@@ -230,7 +230,7 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
     protected PlayerHand clone() throws CloneNotSupportedException {
         PlayerHand copy = (PlayerHand) super.clone();
         copy.cuePointMuSigmaXY = cuePointMuSigmaXY.clone();
-        
+
         return copy;
     }
 
@@ -262,7 +262,7 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
     public double[] getCuePointMuSigmaXY() {
         return cuePointMuSigmaXY;
     }
-    
+
     public double[] getPullDtExtensionDt() {
         return new double[]{minPullDt,
                 maxPullDt,
@@ -309,21 +309,21 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
     public double getMaxExtension() {
         return maxExtension;
     }
-    
+
     public double average() {
 //        double powerScore = (controllablePowerPercentage + maxPowerPercentage) / 2 / hand.nativePowerMul;
         double powerScore = (controllablePowerPercentage + maxPowerPercentage) / 2;
 //        if (hand == Hand.REST) powerScore /= REST_NATIVE_POWER_MUL;
-        
-        double sum = powerScore + 
-                maxSpinPercentage + 
-                powerControl + 
-                computeCuePrecision(1.0) + 
+
+        double sum = powerScore +
+                maxSpinPercentage +
+                powerControl +
+                computeCuePrecision(1.0) +
                 computeSpinControl(1.0);
-        
+
         return sum / 5.0;
     }
-    
+
     public static double sigmaToCuePrecision(double sigma0) {
         return 100.0 - sigma0 * PlayerPerson.CUE_PRECISION_FACTOR;
     }
@@ -331,13 +331,13 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
     public static double sigmaToSpinControl(double sigma1) {
         return 100.0 - sigma1 * PlayerPerson.CUE_PRECISION_FACTOR;
     }
-    
+
     public double computeCuePrecision(double handFeelEffort) {
         return Math.max(0,
                 100.0 - (getCuePointMuSigmaXY()[0] +
                         getCuePointMuSigmaXY()[1]) * PlayerPerson.CUE_PRECISION_FACTOR) * handFeelEffort;
     }
-    
+
     public double computeSpinControl(double handFeelEffort) {
         return Math.max(0,
                 100.0 - (getCuePointMuSigmaXY()[2] +
@@ -376,13 +376,13 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
         LEFT(1.0),
         RIGHT(1.0),
         REST(REST_NATIVE_POWER_MUL);
-        
+
         public final double nativePowerMul;
-        
+
         Hand(double nativePowerMul) {
             this.nativePowerMul = nativePowerMul;
         }
-        
+
         public Hand getAnother() {
             return switch (this) {
                 case LEFT -> RIGHT;
@@ -390,33 +390,33 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
                 case REST -> throw new RuntimeException("Rest does not have another");
             };
         }
-        
+
         public String shownName(ResourceBundle strings) {
             String key = name() + "_" + "HAND";
             key = Util.toLowerCamelCase(key);
             return strings.getString(key);
         }
     }
-    
+
     public static class CueHand {
         public final Hand hand;
         private CueBrand cueBrand;
         public final CueExtension extension;
-        
+
         public CueHand(Hand hand, CueBrand cueBrand, CueExtension cueExtension) {
             this.hand = hand;
             this.cueBrand = cueBrand;
             this.extension = cueExtension;
         }
-        
+
         public static CueHand makeDefault(Hand hand, @Nullable InGamePlayer igp) {
-            CueBrand brand = igp == null ? 
-                    DataLoader.getInstance().getExampleCue() : 
+            CueBrand brand = igp == null ?
+                    DataLoader.getInstance().getExampleCue() :
                     igp.getCueSelection().getSelected().brand;
-            
+
             return new CueHand(
                     hand,
-                    brand, 
+                    brand,
                     CueExtension.NO
             );
         }
@@ -439,7 +439,7 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
                     CueExtension.valueOf(json.getString("extension"))
             );
         }
-        
+
         public JSONObject toJson() {
             JSONObject json = new JSONObject();
             json.put("hand", hand.name());
@@ -448,7 +448,7 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
             return json;
         }
     }
-    
+
     public enum CueExtension {
         NO(1.0, false),
         SHORT(0.93, false),
@@ -459,16 +459,16 @@ public class PlayerHand implements Cloneable, Comparable<PlayerHand> {
                 return SOCKET.getReadable(strings) + " x2";
             }
         };
-        
+
         public static final double SOCKET_COVER_LENGTH = 150.0;  // 套筒套多深
         public final double factor;
         public final boolean socketLike;
-        
+
         CueExtension(double factor, boolean socketLike) {
             this.factor = factor;
             this.socketLike = socketLike;
         }
-        
+
         public String getReadable(ResourceBundle strings) {
             String key = Util.toLowerCamelCase("EXTENSION_" + name());
             return strings.containsKey(key) ? strings.getString(key) : key;

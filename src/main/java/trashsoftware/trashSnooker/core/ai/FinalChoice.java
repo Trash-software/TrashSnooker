@@ -13,6 +13,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public abstract class FinalChoice {
+    
+    public static final double SOLVING_POWER_ERROR = 5.0;
 
     final WhitePrediction wp;
     final CuePlayParams params;
@@ -412,6 +414,10 @@ public abstract class FinalChoice {
         public boolean opponentCanPureAttack(PlayerPerson opponent) {
             double pureAttackThresh = Analyzer.attackProbThreshold(AiCue.PURE_ATTACK_PROB, opponent);
             return defenseResult == null || defenseResult.opponentPotProb > pureAttackThresh;
+        }
+        
+        public boolean isSolving() {
+            return defenseResult != null && defenseResult.isSolving;
         }
 
         @Override

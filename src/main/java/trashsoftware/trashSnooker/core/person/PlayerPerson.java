@@ -884,20 +884,20 @@ public class PlayerPerson {
 
             switch (addWhat) {
                 case PerkManager.CUE_PRECISION:
-                    unit = (120 - cuePrecision) * 0.04;
+                    unit = (120 - cuePrecision) * 0.06;
                     break;
                 case PerkManager.POWER:
                     double sexPowerMax = 120 * parent.getSex().powerMul * hand.nativePowerMul;
-                    unit = (sexPowerMax - normalPower) * 0.04;
+                    unit = (sexPowerMax - normalPower) * 0.06;
                     break;
                 case PerkManager.POWER_CONTROL:
-                    unit = (120 - powerControl) * 0.04;
+                    unit = (120 - powerControl) * 0.06;
                     break;
                 case PerkManager.SPIN:
-                    unit = (120 - spin) * 0.04;
+                    unit = (120 - spin) * 0.06;
                     break;
                 case PerkManager.SPIN_CONTROL:
-                    unit = (120 - spinControl) * 0.04;
+                    unit = (120 - spinControl) * 0.06;
                     break;
                 default:
                     throw new RuntimeException("Unknown type " + addWhat);
@@ -1060,7 +1060,7 @@ public class PlayerPerson {
 
             switch (addWhat) {
                 case PerkManager.AIMING:
-                    unit = (120 - aiming) * 0.04;
+                    unit = (120 - aiming) * 0.06;
                     break;
                 default:
                     throw new RuntimeException("Unknown type " + addWhat);

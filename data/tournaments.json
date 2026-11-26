@@ -723,7 +723,7 @@
       "day_indexes": [
         4, 3, 2, 1, 0
       ],
-      "frameExp": 50,
+      "frameExp": 65,
       "best_single": 2000,
       "ranked": true,
       "professional": false,
@@ -1008,6 +1008,50 @@
       }
     },
     {
+      "id": "haikou_open",
+      "names": {
+        "zh": "斯诺克海口公开赛",
+        "en": "Snooker Haikou Open"
+      },
+      "type": "snooker",
+      "seeds": 0,
+      "places": 32,
+      "pre_matches": [
+        64
+      ],
+      "frames": [
+        5, 3, 3, 3, 3, 1
+      ],
+      "awards": [
+        50000, 20000, 12000, 6000, 3000, 2000
+      ],
+      "day_indexes": [
+        3, 2, 1, 1, 0, 0
+      ],
+      "frameExp": 40,
+      "best_single": 3000,
+      "ranked": true,
+      "professional": false,
+      "class": 4,
+      "date": "08/19",
+      "location": {
+        "country": "CHN",
+        "city": "Haikou"
+      },
+      "fees": {
+        "registry": 200,
+        "flight": 400,
+        "hotel": 400
+      },
+      "table": {
+        "goodness": "good",
+        "smoothness": "medium",
+        "cushionSpec": "normal",
+        "pocketSize": "large",
+        "pocketDifficulty": "loose"
+      }
+    },
+    {
       "id": "eight_master",
       "names": {
         "zh": "中式八球大师赛",
@@ -1030,7 +1074,7 @@
       "frameExp": 30,
       "ranked": false,
       "professional": true,
-      "date": "08/22",
+      "date": "08/26",
       "location": {
         "country": "CHN",
         "city": "Harbin"

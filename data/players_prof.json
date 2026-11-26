@@ -1395,10 +1395,10 @@
         "controllablePower": 82,
         "powerControl": 97.0,
         "pullDt": [
-          50.0,
+          160.0,
           220.0,
-          50,
-          160
+          50.0,
+          150.0
         ],
         "cuePlayType": "p1,h800,e500;r,r,l,l,r,r,l,l",
         "cueSwingMag": 3.0,
@@ -1407,7 +1407,17 @@
           2,
           0,
           3
-        ]
+        ],
+        "specialAction": {
+          "doubleCueAction": {
+            "minPower": 5.0,
+            "maxPower": 60.0,
+            "minDt": 80.0,
+            "maxDt": 120.0,
+            "holdMs": 150,
+            "speed": 0.7
+          }
+        }
       },
       "nonDominant": {
         "hand": "left",
@@ -1437,10 +1447,10 @@
         "controllablePower": 76,
         "powerControl": 95,
         "pullDt": [
-          50.0,
+          100.0,
           200.0,
-          50,
-          150
+          80,
+          160
         ],
         "cuePlayType": "p1,h800,e500;s,s,s,s,r,r,r,r",
         "cueSwingMag": 5.0,
@@ -1462,16 +1472,6 @@
         "snookerBreak": "right",
         "cebSideBreak": false,
         "withdrawAfter": 2
-      },
-      "specialAction": {
-        "doubleCueAction": {
-          "minPower": 5.0,
-          "maxPower": 50.0,
-          "minDt": 60.0,
-          "maxDt": 120.0,
-          "holdMs": 300,
-          "speed": 0.7
-        }
       },
       "games": [
         "snooker"

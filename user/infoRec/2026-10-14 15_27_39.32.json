@@ -1,0 +1,3167 @@
+{
+  "saveVersion": 66,
+  "frames": [
+    {
+      "frameIndex": 1,
+      "frameNumber": 1,
+      "cueRecs": [
+        {
+          "scoresAfter": [
+            0,
+            0
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "specials": ["BALL_IN_HAND"],
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "BREAK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            1
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3039.2225096175707,
+              1663.3131176718273
+            ],
+            "estPotProb": 0.18122139578307306,
+            "tarPocketDt": 665.5016839282358,
+            "whiteTarDt": 2865.544614426407,
+            "angle": 0.2580142921337334,
+            "whitePos": [
+              184.63021200911123,
+              1413.0157910727582
+            ],
+            "collisionPos": [
+              2990.166045326686,
+              1644.6124989896587
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3348.46830310352,
+              1151.1899244923397
+            ],
+            "estPotProb": 0.7975310301965433,
+            "tarPocketDt": 800.4316735930583,
+            "whiteTarDt": 477.78536265997667,
+            "angle": 0.05776568928884007,
+            "whitePos": [
+              3136.376097561168,
+              723.05939635833
+            ],
+            "collisionPos": [
+              3327.906961109253,
+              1102.8838070642203
+            ],
+            "tarCushionPos": [
+              3672.637234108894,
+              1912.553498682344
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            0,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "potInfo": {
+            "targetPos": [
+              2169.916442850862,
+              927.707576242334
+            ],
+            "estPotProb": 0.4225249870362382,
+            "tarPocketDt": 1776.9237387667808,
+            "whiteTarDt": 515.9113470935882,
+            "angle": 0.061528384740883624,
+            "whitePos": [
+              1720.7107393461938,
+              673.9778893730261
+            ],
+            "collisionPos": [
+              2126.159027478594,
+              898.6982897656278
+            ],
+            "tarCushionPos": [
+              3620.394162321902,
+              1888.9839734999096
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2814.334389995,
+              859.5771131563155
+            ],
+            "estPotProb": 0.5935073534146207,
+            "tarPocketDt": 1407.6122347970047,
+            "whiteTarDt": 315.4830337775338,
+            "angle": 0.48204463720960145,
+            "whitePos": [
+              2905.8808809026827,
+              557.668543215073
+            ],
+            "collisionPos": [
+              2847.7363262156387,
+              819.0732778467658
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            1,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "REST"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "SOLVE"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "potInfo": {
+            "targetPos": [
+              2792.0188500794234,
+              1176.0041753692794
+            ],
+            "estPotProb": 0.5116090091855108,
+            "tarPocketDt": 1126.2188826032723,
+            "whiteTarDt": 1049.8186590736796,
+            "angle": 0.3634251431828863,
+            "whitePos": [
+              2249.269126950614,
+              277.370793515
+            ],
+            "collisionPos": [
+              2750.41793376961,
+              1143.9789698502843
+            ],
+            "tarCushionPos": [
+              3673.463775135687,
+              1854.2029803108796
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "SOLVE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "potInfo": {
+            "targetPos": [
+              3598.4395263291913,
+              782.3413969538998
+            ],
+            "estPotProb": 0.11502509298697522,
+            "tarPocketDt": 1105.502586973488,
+            "whiteTarDt": 707.0108994576752,
+            "angle": 0.8916966974876896,
+            "whitePos": [
+              3046.6279357461394,
+              340.33644172132176
+            ],
+            "collisionPos": [
+              3595.0622821588313,
+              729.9501365364569
+            ],
+            "tarCushionPos": [
+              3666.3949719723255,
+              1607.805130062311
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            2,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3539.059735012696,
+              1760.150227766662
+            ],
+            "estPotProb": 0.9425610825318027,
+            "tarPocketDt": 178.89545102825247,
+            "whiteTarDt": 2303.790470316046,
+            "angle": 0.6411261870093934,
+            "whitePos": [
+              1261.4231408862174,
+              1413.99697237974
+            ],
+            "collisionPos": [
+              3501.0876024909257,
+              1723.8960276578202
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            1,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            2,
+            8
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 6,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "SOLVE"
+          },
+          "player": 1,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            2,
+            9
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2017.6850312938243,
+              1702.7396666088355
+            ],
+            "estPotProb": 0.9102827389345107,
+            "tarPocketDt": 257.44338160653325,
+            "whiteTarDt": 994.521478955104,
+            "angle": 0.34524068790276186,
+            "whitePos": [
+              2707.145112247144,
+              985.9985914115998
+            ],
+            "collisionPos": [
+              2042.411476543331,
+              1656.427109487242
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            2,
+            16
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              265.7794801584567,
+              621.7082495989265
+            ],
+            "estPotProb": 0.5379268627506724,
+            "tarPocketDt": 485.40698583824167,
+            "whiteTarDt": 1048.0257379627544,
+            "angle": 0.18059944186987842,
+            "whitePos": [
+              337.7329685693723,
+              1667.2610425930804
+            ],
+            "collisionPos": [
+              277.6861522571544,
+              672.8402471754787
+            ],
+            "tarCushionPos": [
+              150.6498388511889,
+              126.7391274258018
+            ],
+            "pocketName": "TOP_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            2,
+            17
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3034.281114154249,
+              398.772666395956
+            ],
+            "estPotProb": 0.3038008143780986,
+            "tarPocketDt": 679.2650557359872,
+            "whiteTarDt": 1522.8318753382794,
+            "angle": 0.30896544181322394,
+            "whitePos": [
+              1843.5419518573476,
+              1348.065649578058
+            ],
+            "collisionPos": [
+              2984.9590118737624,
+              416.7610045226077
+            ],
+            "tarCushionPos": [
+              3683.6314094823965,
+              160.9608861341444
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            2,
+            22
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "pots": {"5": 1},
+          "potInfo": {
+            "targetPos": [
+              1908.35,
+              1018
+            ],
+            "estPotProb": 0.1940254250591804,
+            "tarPocketDt": 1960.588093532142,
+            "whiteTarDt": 624.02693226901,
+            "angle": 0.39430431696714363,
+            "whitePos": [
+              2529.4727934379366,
+              1078.1339144653477
+            ],
+            "collisionPos": [
+              1955.5879979304743,
+              1040.9089826065904
+            ],
+            "tarCushionPos": [
+              130.60576268802453,
+              155.6202577335268
+            ],
+            "pocketName": "TOP_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            5
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            2,
+            23
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2912.0594260995044,
+              1403.8902706594906
+            ],
+            "estPotProb": 0.2757173277414791,
+            "tarPocketDt": 895.1502313857868,
+            "whiteTarDt": 1792.6386092055234,
+            "angle": 0.048333283846779485,
+            "whitePos": [
+              1448.2288700929305,
+              369.118176662074
+            ],
+            "collisionPos": [
+              2868.2639077803165,
+              1374.9385438195566
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            2,
+            30
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.4882710241575936,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 476.69135873328383,
+            "angle": 0.2962126628140602,
+            "whitePos": [
+              3337.0820173014745,
+              1493.6394018350634
+            ],
+            "collisionPos": [
+              3351.460903917272,
+              1067.5773168540175
+            ],
+            "tarCushionPos": [
+              3681.2767307561626,
+              114.79535242528206
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            2,
+            31
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2798.8811357076875,
+              1172.2097304924102
+            ],
+            "estPotProb": 0.47957699374171736,
+            "tarPocketDt": 1123.3055908782867,
+            "whiteTarDt": 742.1347627015886,
+            "angle": 0.08990973192197882,
+            "whitePos": [
+              2188.3592254223604,
+              750.277267802351
+            ],
+            "collisionPos": [
+              2758.2291659130306,
+              1138.9882416386445
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            2,
+            38
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.4461783792791309,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 718.7916682534433,
+            "angle": 0.17164385788771774,
+            "whitePos": [
+              3246.179003948662,
+              1726.2668133744066
+            ],
+            "collisionPos": [
+              3351.5085828058745,
+              1067.5939039489717
+            ],
+            "tarCushionPos": [
+              3682.8462099264184,
+              112.8691761663424
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            2,
+            39
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2851.034378021456,
+              1061.562780505228
+            ],
+            "estPotProb": 0.3969786343383914,
+            "tarPocketDt": 1222.8628788538906,
+            "whiteTarDt": 861.5494833634323,
+            "angle": 0.08569692410323793,
+            "whitePos": [
+              2330.022535694332,
+              1747.7217798914437
+            ],
+            "collisionPos": [
+              2816.177650657344,
+              1100.8216470046
+            ],
+            "tarCushionPos": null,
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            2,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "pots": {"5": 1},
+          "potInfo": {
+            "targetPos": [
+              1908.35,
+              1018
+            ],
+            "estPotProb": 0.9744106557525398,
+            "tarPocketDt": 917.8125,
+            "whiteTarDt": 307.22858900963257,
+            "angle": 0.05299717082599198,
+            "whitePos": [
+              1894.8531862220989,
+              1324.9319825673017
+            ],
+            "collisionPos": [
+              1909.6193789610882,
+              1070.484651028539
+            ],
+            "tarCushionPos": [
+              1886.1857061249498,
+              98.29045252426445
+            ],
+            "pocketName": "TOP_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            5
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            2,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "potInfo": {
+            "targetPos": [
+              2811.7228130423564,
+              1009.0828777692881
+            ],
+            "estPotProb": 0.459661778100918,
+            "tarPocketDt": 1281.4730769994496,
+            "whiteTarDt": 520.8755003597058,
+            "angle": 0.06384923733270575,
+            "whitePos": [
+              3199.508826634253,
+              1356.8375248086613
+            ],
+            "collisionPos": [
+              2847.689649720295,
+              1047.3273104047114
+            ],
+            "tarCushionPos": [
+              2005.784203299139,
+              148.66129366724473
+            ],
+            "pocketName": "TOP_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            3,
+            44
+          ],
+          "cueHand": {
+            "extension": "SHORT",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3119.563690074528,
+              1026.5968664188638
+            ],
+            "estPotProb": 0.8836974031861107,
+            "tarPocketDt": 1032.9900610683826,
+            "whiteTarDt": 324.3429354676227,
+            "angle": 0.356855793433259,
+            "whitePos": [
+              2874.144396229602,
+              1238.6527788486103
+            ],
+            "collisionPos": [
+              3092.041758272008,
+              1071.3047318638482
+            ],
+            "tarCushionPos": [
+              3676.403284443825,
+              119.17268366290497
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            1,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            10,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.8084109755385831,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 575.1803899455684,
+            "angle": 0.21579897388935088,
+            "whitePos": [
+              3079.5704847501693,
+              1515.209494404113
+            ],
+            "collisionPos": [
+              3351.938492037104,
+              1067.741135422438
+            ],
+            "tarCushionPos": [
+              3671.0470357956547,
+              123.153995287185
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            7,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            11,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3349.5346109737206,
+              1223.240331120628
+            ],
+            "estPotProb": 0.8964333432620486,
+            "tarPocketDt": 734.4075334310868,
+            "whiteTarDt": 798.8911259736724,
+            "angle": 0.08656191547376424,
+            "whitePos": [
+              3064.145340624945,
+              477.0634113963071
+            ],
+            "collisionPos": [
+              3326.6073976857633,
+              1176.0111779998947
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            1,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            18,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.6093539545852609,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 462.0395941898596,
+            "angle": 0.6778195058473464,
+            "whitePos": [
+              3494.642717199664,
+              573.4469278399876
+            ],
+            "collisionPos": [
+              3350.761755101304,
+              968.6718188385122
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            7,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            19,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              258.0312872727148,
+              616.2605105163083
+            ],
+            "estPotProb": 0.9249129786295156,
+            "tarPocketDt": 478.31224299387713,
+            "whiteTarDt": 229.19038263803193,
+            "angle": 0.7892552985251484,
+            "whitePos": [
+              430.70373331890227,
+              766.9670394730657
+            ],
+            "collisionPos": [
+              270.13717986337343,
+              667.3457071502668
+            ],
+            "tarCushionPos": [
+              140.41933662558327,
+              119.34414193398754
+            ],
+            "pocketName": "TOP_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            1,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 4,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            19,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            44
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            45
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2786.2611417107146,
+              434.0205701906836
+            ],
+            "estPotProb": 0.15826503232669942,
+            "tarPocketDt": 924.8016883434746,
+            "whiteTarDt": 2617.496262273381,
+            "angle": 0.0022253441504203053,
+            "whitePos": [
+              296.7914136374532,
+              1242.616362921491
+            ],
+            "collisionPos": [
+              2735.9719937661616,
+              449.09543099846826
+            ],
+            "tarCushionPos": [
+              3679.8940434603273,
+              166.48844742513506
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            49
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 4,
+          "pots": {"4": 1},
+          "potInfo": {
+            "targetPos": [
+              325.12560075873006,
+              1644.4143920415906
+            ],
+            "estPotProb": 0.4386679836191123,
+            "tarPocketDt": 298.0341447038943,
+            "whiteTarDt": 2590.091932232119,
+            "angle": 0.46574623181379327,
+            "whitePos": [
+              2613.978159493955,
+              432.0901030062169
+            ],
+            "collisionPos": [
+              357.09669779276163,
+              1602.7718788920392
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            4
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            19,
+            50
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3169.2869094726107,
+              1395.177968602246
+            ],
+            "estPotProb": 0.638027282149142,
+            "tarPocketDt": 698.4497523605144,
+            "whiteTarDt": 603.21336236825,
+            "angle": 0.3002482925158483,
+            "whitePos": [
+              2641.1427390224667,
+              1103.7502833025494
+            ],
+            "collisionPos": [
+              3131.3353912143975,
+              1358.902188958383
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            55
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "pots": {"5": 1},
+          "potInfo": {
+            "targetPos": [
+              1908.35,
+              1018
+            ],
+            "estPotProb": 0.43579255090535196,
+            "tarPocketDt": 917.8125,
+            "whiteTarDt": 621.7703545788168,
+            "angle": 0.5516064312512625,
+            "whitePos": [
+              1606.258952643175,
+              474.5486471266043
+            ],
+            "collisionPos": [
+              1909.5148519732381,
+              965.5129242396024
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            5
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            19,
+            56
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3528.0923948609625,
+              818.6782556854077
+            ],
+            "estPotProb": 0.45886293820408985,
+            "tarPocketDt": 682.5973629442518,
+            "whiteTarDt": 1020.7597677267731,
+            "angle": 0.018497560079383746,
+            "whitePos": [
+              3303.6857175914856,
+              1814.4654551444532
+            ],
+            "collisionPos": [
+              3518.2161506390034,
+              870.2409360207693
+            ],
+            "tarCushionPos": [
+              3660.2017233341107,
+              129.3614247055984
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            62
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 6,
+          "pots": {"6": 1},
+          "potInfo": {
+            "targetPos": [
+              2746.592058520255,
+              1020.6558928492384
+            ],
+            "estPotProb": 0.2525757288270065,
+            "tarPocketDt": 1244.9545417029226,
+            "whiteTarDt": 684.3747960361248,
+            "angle": 0.409096749460796,
+            "whitePos": [
+              2987.7444237373893,
+              1661.1357115786573
+            ],
+            "collisionPos": [
+              2782.572454440448,
+              1058.8875699649186
+            ],
+            "tarCushionPos": null,
+            "pocketName": "TOP_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            6
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            19,
+            63
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3301.596229983249,
+              1416.234614392699
+            ],
+            "estPotProb": 0.471865453756221,
+            "tarPocketDt": 594.6116134229204,
+            "whiteTarDt": 676.7209810658833,
+            "angle": 0.6830249436701415,
+            "whitePos": [
+              3283.6174929255403,
+              739.7524998999497
+            ],
+            "collisionPos": [
+              3267.537371916802,
+              1376.2815899656766
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            19,
+            68
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "pots": {"5": 1},
+          "potInfo": {
+            "targetPos": [
+              1908.35,
+              1018
+            ],
+            "estPotProb": 0.5672247410195452,
+            "tarPocketDt": 917.8125,
+            "whiteTarDt": 470.76944469743876,
+            "angle": 0.42136415348378775,
+            "whitePos": [
+              1735.5976393371507,
+              580.0725037792812
+            ],
+            "collisionPos": [
+              1907.4652060920453,
+              965.5074567573625
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            5
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            19,
+            68
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 2,
+          "potInfo": {
+            "targetPos": [
+              541.2927099100115,
+              992.8484341492987
+            ],
+            "estPotProb": 0.4719462990924516,
+            "tarPocketDt": 928.9168543010808,
+            "whiteTarDt": 887.219584414694,
+            "angle": 0.045050871817205795,
+            "whitePos": [
+              880.3458513344546,
+              1812.7274241589214
+            ],
+            "collisionPos": [
+              565.3679207925869,
+              1039.5028460993863
+            ],
+            "tarCushionPos": [
+              150.30745933137388,
+              234.78186299402853
+            ],
+            "pocketName": "TOP_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 2
+        }
+      ],
+      "winner": 2
+    },
+    {
+      "frameIndex": 2,
+      "frameNumber": 2,
+      "cueRecs": [
+        {
+          "scoresAfter": [
+            0,
+            0
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "specials": ["BALL_IN_HAND"],
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "BREAK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            0
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            0
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            0
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            1
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3398.658420452386,
+              1719.266977348847
+            ],
+            "estPotProb": 0.33612915581968905,
+            "tarPocketDt": 315.3235273614551,
+            "whiteTarDt": 3072.4458637083576,
+            "angle": 0.5427602938565933,
+            "whitePos": [
+              326.975113787778,
+              1650.8180987855344
+            ],
+            "collisionPos": [
+              3354.2649129821057,
+              1691.2408015695287
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            1
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 2,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            0,
+            1
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            0,
+            1
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "potInfo": {
+            "targetPos": [
+              3131.765603764309,
+              1853.3458444383532
+            ],
+            "estPotProb": 0.199418484084942,
+            "tarPocketDt": 535.6654113115653,
+            "whiteTarDt": 2281.7143924561874,
+            "angle": 0.11376440272677368,
+            "whitePos": [
+              883.5953925880526,
+              1463.5365701497399
+            ],
+            "collisionPos": [
+              3079.633109351729,
+              1847.1447878017987
+            ],
+            "tarCushionPos": [
+              3399.634208106406,
+              1885.1933369170124
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            1
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              1620.7301466730037,
+              1612.0967620858116
+            ],
+            "estPotProb": 0.8915880884683878,
+            "tarPocketDt": 432.65310637134786,
+            "whiteTarDt": 960.6514798553113,
+            "angle": 0.3617276679179888,
+            "whitePos": [
+              778.2364178771775,
+              1150.5173185575015
+            ],
+            "collisionPos": [
+              1587.2486769720615,
+              1571.6586465016976
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            1,
+            0
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 1,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            1
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "profSnookerCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "DEFENSE"
+          },
+          "player": 1,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            2
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2977.8857463096956,
+              1120.7253565392027
+            ],
+            "estPotProb": 0.09154968208237779,
+            "tarPocketDt": 1029.263540869104,
+            "whiteTarDt": 2687.2639496616375,
+            "angle": 0.8652859171535408,
+            "whitePos": [
+              290.83045163013423,
+              1154.2123463352368
+            ],
+            "collisionPos": [
+              2941.9009112246913,
+              1082.4978586997247
+            ],
+            "tarCushionPos": [
+              3676.664694680896,
+              1863.230567711908
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            9
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              2662.605056777474,
+              1482.967069598857
+            ],
+            "estPotProb": 0.21968559095781548,
+            "tarPocketDt": 1081.6370736323565,
+            "whiteTarDt": 1405.7426718633292,
+            "angle": 0.23867596389700269,
+            "whitePos": [
+              1511.536764677532,
+              676.0257790333206
+            ],
+            "collisionPos": [
+              2613.940847985865,
+              1463.2682156220976
+            ],
+            "tarCushionPos": [
+              3710.8235187340797,
+              1909.498852069555
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            10
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2412.975154636225,
+              648.9715405193296
+            ],
+            "estPotProb": 0.34192811207342233,
+            "tarPocketDt": 745.5269745759406,
+            "whiteTarDt": 1103.2397702193311,
+            "angle": 0.2809674389447654,
+            "whitePos": [
+              3347.9808432024,
+              1234.550188475772
+            ],
+            "collisionPos": [
+              2449.878878256652,
+              686.312739504693
+            ],
+            "tarCushionPos": [
+              1879.198628562119,
+              108.52478457001702
+            ],
+            "pocketName": "TOP_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            15
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "pots": {"5": 1},
+          "potInfo": {
+            "targetPos": [
+              1666.7086409577114,
+              200.78187223449024
+            ],
+            "estPotProb": 0.5069387386040729,
+            "tarPocketDt": 261.7437184061069,
+            "whiteTarDt": 866.8548641377585,
+            "angle": 0.10499725996259635,
+            "whitePos": [
+              903.1328358261503,
+              611.134580641514
+            ],
+            "collisionPos": [
+              1616.760873198044,
+              216.95192267835952
+            ],
+            "tarCushionPos": [
+              1933.2433178518068,
+              102.44724728004456
+            ],
+            "pocketName": "TOP_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            5
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            16
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              1579.6637668265175,
+              564.444665472632
+            ],
+            "estPotProb": 0.6028832778901609,
+            "tarPocketDt": 1946.5537505662805,
+            "whiteTarDt": 361.8269595292215,
+            "angle": 0.00441555257838111,
+            "whitePos": [
+              1846.289567890427,
+              319.8441118158803
+            ],
+            "collisionPos": [
+              1618.4141134818353,
+              529.0234754785902
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            21
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "pots": {"5": 1},
+          "potInfo": {
+            "targetPos": [
+              1908.35,
+              1018
+            ],
+            "estPotProb": 0.5149003271572814,
+            "tarPocketDt": 917.8125,
+            "whiteTarDt": 590.2962786475031,
+            "angle": 0.41401121476957137,
+            "whitePos": [
+              1690.370399739985,
+              469.4249454672817
+            ],
+            "collisionPos": [
+              1908.9229198562946,
+              965.5031265112397
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            5
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            22
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3302.612739305525,
+              1002.1004418021517
+            ],
+            "estPotProb": 0.7160382556944931,
+            "tarPocketDt": 926.297321311133,
+            "whiteTarDt": 458.8442289646454,
+            "angle": 0.081100631163606,
+            "whitePos": [
+              3092.565235395559,
+              1410.044154286304
+            ],
+            "collisionPos": [
+              3281.5456182100856,
+              1050.1881357982322
+            ],
+            "tarCushionPos": null,
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            29
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.649310002784854,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 436.6333329896801,
+            "angle": 0.13677285933596828,
+            "whitePos": [
+              3277.6582468360284,
+              1445.0292512272802
+            ],
+            "collisionPos": [
+              3352.033406661451,
+              1067.7730825594065
+            ],
+            "tarCushionPos": [
+              3667.9555927898537,
+              125.6270203606422
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            30
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3506.987093903885,
+              1089.4810066615414
+            ],
+            "estPotProb": 0.4374993413630728,
+            "tarPocketDt": 812.0792622477564,
+            "whiteTarDt": 748.1945986663413,
+            "angle": 0.13803425412861814,
+            "whitePos": [
+              3267.3538161640613,
+              380.6996231072355
+            ],
+            "collisionPos": [
+              3497.086859647794,
+              1037.922929564976
+            ],
+            "tarCushionPos": [
+              3664.1740465440316,
+              1907.6575446905058
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            37
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.5629296131918111,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 280.32611267882,
+            "angle": 0.36081515791923113,
+            "whitePos": [
+              3358.684056145341,
+              1298.1459260034446
+            ],
+            "collisionPos": [
+              3352.435748099024,
+              1067.9062732917569
+            ],
+            "tarCushionPos": [
+              3655.0126846509133,
+              134.09080696094153
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            38
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2309.4443995552806,
+              974.5366572653606
+            ],
+            "estPotProb": 0.4766771691420877,
+            "tarPocketDt": 1041.5987534457797,
+            "whiteTarDt": 428.75691645948336,
+            "angle": 0.44067682096856475,
+            "whitePos": [
+              2612.109972289734,
+              670.8492447946265
+            ],
+            "collisionPos": [
+              2330.106204286447,
+              926.2734224912055
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            42
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 4,
+          "pots": {"4": 1},
+          "potInfo": {
+            "targetPos": [
+              860.9365499999999,
+              1018
+            ],
+            "estPotProb": 0.5490431565138092,
+            "tarPocketDt": 1121.6351612047931,
+            "whiteTarDt": 326.1797615627946,
+            "angle": 0.33224837269621843,
+            "whitePos": [
+              989.9049461482756,
+              718.3996167423963
+            ],
+            "collisionPos": [
+              894.7068857644774,
+              977.802806365816
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            4
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            43
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2893.1912768124616,
+              505.3282977466463
+            ],
+            "estPotProb": 0.3324118657658617,
+            "tarPocketDt": 850.8875663190042,
+            "whiteTarDt": 1466.4228593281978,
+            "angle": 0.018647700626039487,
+            "whitePos": [
+              1549.7674409532485,
+              1093.2129799808451
+            ],
+            "collisionPos": [
+              2845.563590601972,
+              527.4157045168488
+            ],
+            "tarCushionPos": [
+              3709.857813465784,
+              126.54595678393919
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            50
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.3034013412163925,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 675.3375391889945,
+            "angle": 0.5415989252861666,
+            "whitePos": [
+              2869.461380631016,
+              563.2382727917325
+            ],
+            "collisionPos": [
+              3351.4983490515106,
+              968.4096523671949
+            ],
+            "tarCushionPos": null,
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            51
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2780.0560029705807,
+              1291.3714510690459
+            ],
+            "estPotProb": 0.36296205170374507,
+            "tarPocketDt": 1067.2301426585816,
+            "whiteTarDt": 885.9315294509929,
+            "angle": 0.23067453761824386,
+            "whitePos": [
+              2167.808342779822,
+              651.0375713888304
+            ],
+            "collisionPos": [
+              2736.9531707231768,
+              1261.3981999103764
+            ],
+            "tarCushionPos": [
+              3650.061938401543,
+              1898.7864819252889
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            58
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.3440401744492385,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 771.4949731245321,
+            "angle": 0.35088766645412317,
+            "whitePos": [
+              2896.93633944916,
+              1628.4195393347857
+            ],
+            "collisionPos": [
+              3352.557682547329,
+              1067.94592825614
+            ],
+            "tarCushionPos": [
+              3658.6545885872792,
+              131.74980889950984
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            59
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3199.495334265724,
+              590.1539780796007
+            ],
+            "estPotProb": 0.7323142142295849,
+            "tarPocketDt": 641.531113650201,
+            "whiteTarDt": 672.580496589729,
+            "angle": 0.17029008692399294,
+            "whitePos": [
+              2788.104897299878,
+              1122.2464820353853
+            ],
+            "collisionPos": [
+              3161.186266018449,
+              626.0519627831588
+            ],
+            "tarCushionPos": null,
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            66
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.6178976874457436,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 352.3449305279254,
+            "angle": 0.23766222563393513,
+            "whitePos": [
+              3323.7805762013863,
+              668.53441880125
+            ],
+            "collisionPos": [
+              3351.9609891111304,
+              968.2512737128574
+            ],
+            "tarCushionPos": [
+              3668.4238294046218,
+              1910.6699763528557
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            67
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "REST"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              3119.987793008688,
+              1738.9373136798788
+            ],
+            "estPotProb": 0.8236292658819262,
+            "tarPocketDt": 565.8400025929109,
+            "whiteTarDt": 314.3336350847723,
+            "angle": 0.26289976700125894,
+            "whitePos": [
+              2805.944472004599,
+              1725.4307716231785
+            ],
+            "collisionPos": [
+              3069.0892637958145,
+              1726.0691467385807
+            ],
+            "tarCushionPos": [
+              3686.8154651095288,
+              1881.9326768606898
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            74
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 7,
+          "pots": {"7": 1},
+          "potInfo": {
+            "targetPos": [
+              3368.733414,
+              1018
+            ],
+            "estPotProb": 0.6872384222910468,
+            "tarPocketDt": 917.4013451480739,
+            "whiteTarDt": 259.9551878086501,
+            "angle": 0.24861267889214633,
+            "whitePos": [
+              3334.6200615785633,
+              760.2928428327971
+            ],
+            "collisionPos": [
+              3351.4919807233164,
+              968.4118660709182
+            ],
+            "tarCushionPos": [
+              3683.8520872148442,
+              1923.8733970705173
+            ],
+            "pocketName": "BOT_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            7
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            75
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "pots": {"1": 1},
+          "potInfo": {
+            "targetPos": [
+              2872.2104268908624,
+              1423.754979103999
+            ],
+            "estPotProb": 0.3318392871253373,
+            "tarPocketDt": 1500.8768874545513,
+            "whiteTarDt": 364.74817583790406,
+            "angle": 0.43899387223299335,
+            "whitePos": [
+              2806.9602850229307,
+              1782.6193695961365
+            ],
+            "collisionPos": [
+              2844.7620960798336,
+              1468.5080684005181
+            ],
+            "tarCushionPos": [
+              3669.0034615156355,
+              124.64111431078084
+            ],
+            "pocketName": "TOP_RIGHT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            1
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        },
+        {
+          "scoresAfter": [
+            1,
+            80
+          ],
+          "cueHand": {
+            "extension": "NO",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 5,
+          "pots": {"5": 1},
+          "potInfo": {
+            "targetPos": [
+              1816.8644776555045,
+              1192.9378836825783
+            ],
+            "estPotProb": 0.43481986994902533,
+            "tarPocketDt": 1096.5732998012797,
+            "whiteTarDt": 82.08799617730831,
+            "angle": 0.9810630389916364,
+            "whitePos": [
+              1844.0177324654028,
+              1270.4049080841553
+            ],
+            "collisionPos": [
+              1812.089013898249,
+              1245.2202418925344
+            ],
+            "tarCushionPos": null,
+            "pocketName": "TOP_MID",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            5
+          ],
+          "attemptBase": {
+            "success": true,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 0
+        },
+        {
+          "scoresAfter": [
+            1,
+            80
+          ],
+          "cueHand": {
+            "extension": "SHORT",
+            "brand": "GirlCue",
+            "hand": "RIGHT"
+          },
+          "firstHit": 1,
+          "potInfo": {
+            "targetPos": [
+              1940.2545831713887,
+              575.3875346804655
+            ],
+            "estPotProb": 0.3083957999763039,
+            "tarPocketDt": 1839.79844851787,
+            "whiteTarDt": 230.0930773622456,
+            "angle": 0.3128661213487596,
+            "whitePos": [
+              2170.33750562214,
+              573.2258116292879
+            ],
+            "collisionPos": [
+              1991.0910736109217,
+              588.4986479334848
+            ],
+            "tarCushionPos": [
+              285.15790703339053,
+              150.2879940017704
+            ],
+            "pocketName": "TOP_LEFT",
+            "isDouble": false
+          },
+          "gainScores": [
+            0,
+            0
+          ],
+          "attemptBase": {
+            "success": false,
+            "type": "ATTACK"
+          },
+          "player": 2,
+          "target": 1
+        }
+      ],
+      "winner": 2
+    }
+  ],
+  "players": [
+    "Selby",
+    "custom_8B2113B482528C95"
+  ],
+  "careerMatchId": "custom_8B2113B482528C95+2024+professional_champ-ROUND_1-0",
+  "gameValues": {
+    "ball": "SNOOKER_BALL",
+    "gameRule": "SNOOKER",
+    "subRules": ["SNOOKER_STD"],
+    "devMode": false,
+    "table": {
+      "tableOrdinal": 0,
+      "pocketDifficultyOrdinal": 3,
+      "holeSizeOrdinal": 2
+    }
+  },
+  "entireBeginTime": "2026-10-14 15_27_39.32",
+  "totalFrames": 3
+}

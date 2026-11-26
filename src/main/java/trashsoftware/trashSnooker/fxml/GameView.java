@@ -1988,13 +1988,23 @@ public class GameView implements Initializable {
             }
         } else {
             double[] ballRealPos = gamePane.getRealPlaceCanPlaceBall(mouseX, mouseY);
-            if (game.getGame().isInTable(ballRealPos[0], ballRealPos[1]) &&
+            Game<?, ?, ?> gameFrame = game.getGame();
+            if (gameFrame.isInTable(ballRealPos[0], ballRealPos[1]) &&
                     !game.getGame().isOccupied(ballRealPos[0], ballRealPos[1])) {
                 debuggingBall.setX(ballRealPos[0]);
                 debuggingBall.setY(ballRealPos[1]);
                 debuggingBall.setPotted(false);
                 debuggingBall = null;
                 cursorDrawer.synchronizeGame();
+
+                // 基本上等效
+                try {
+                    gameFrame.getRecorder().recordScore(gameFrame.makeScoreResult(gameFrame.getCuingPlayer()));
+                    gameFrame.getRecorder().writePickBall();
+                } catch (RecordingException re) {
+                    EventLogger.error(re);
+                    gameFrame.getRecorder().abort();
+                }
             }
         }
     }
@@ -2675,11 +2685,11 @@ public class GameView implements Initializable {
         return cuing.getCueSelection().getSelected().getNonNullInstance();
     }
 
-    private CuePlayParams applyRandomCueError(Player player, double psyFactor) {
+    private CuePlayParams applyRandomCueError(Player player, double psyFactor, double powerFactor) {
         Random random = new Random();
         double sd = 1 / psyFactor;
         return applyCueError(player,
-                random.nextGaussian() * sd, random.nextGaussian() * sd, random.nextGaussian() * sd,
+                random.nextGaussian() * sd * powerFactor, random.nextGaussian() * sd, random.nextGaussian() * sd,
                 true,
                 currentHand);
     }
@@ -2971,7 +2981,7 @@ public class GameView implements Initializable {
         double playerPsyFactor = player.getInGamePlayer().getPsyMul(gamePlayStage(),
                 game.getGame().frameImportance(player.getInGamePlayer().getPlayerNumber()));
 
-        CuePlayParams params = applyRandomCueError(player, enablePsy ? playerPsyFactor : 1.0);
+        CuePlayParams params = applyRandomCueError(player, enablePsy ? playerPsyFactor : 1.0, 1.0);
         if (careerMatch != null) {
             reduceCueHp(getCuingCue(), player, params);
         }
@@ -3486,7 +3496,9 @@ public class GameView implements Initializable {
             aimingChanged();
             updateBeforeCue();
 
-            CuePlayParams realParams = applyRandomCueError(player, cueResult.getTotalPsyFactor());
+            // 解球时加大力量误差
+            double aiPowerError = (cueResult.getChoice() instanceof FinalChoice.DefenseChoice dc && dc.isSolving()) ? FinalChoice.SOLVING_POWER_ERROR : 1.0; 
+            CuePlayParams realParams = applyRandomCueError(player, cueResult.getTotalPsyFactor(), aiPowerError);
             if (aiHelpPlayerPlaying && careerMatch != null) {
                 reduceCueHp(getCuingCue(), player, realParams);
             }

@@ -6,7 +6,7 @@
         "1": "2026-09-16 00:51:29",
         "2": "2026-09-23 02:56:42"
       },
-      "completions": 203923,
+      "completions": 295925,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -18,15 +18,20 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
+    "poolBreakClear": {
+      "levelDates": {"0": "2026-09-22 07:37:22"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
     "accuracyWin": {
       "levelDates": {"0": "2026-09-22 08:29:11"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "poolBreakClear": {
-      "levelDates": {"0": "2026-09-22 07:37:22"},
+    "pottingMachine": {
+      "levelDates": {"0": "2026-11-24 06:12:43"},
       "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
+      "levelAwardReceived": {"0": "NOT_RECEIVED"}
     },
     "poolClear": {
       "levelDates": {"0": "2026-09-11 21:11:34"},
@@ -40,16 +45,16 @@
     },
     "finalFrameUsualGuest": {
       "levelDates": {},
-      "completions": 2,
+      "completions": 3,
       "levelAwardReceived": {"0": "NOT_COMPLETED"}
-    },
-    "secondPlace": {
-      "levelDates": {"0": "2026-09-11 19:04:56"},
-      "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
     },
     "freeBallFail": {
       "levelDates": {"0": "2026-09-15 19:39:13"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
+    "secondPlace": {
+      "levelDates": {"0": "2026-09-11 19:04:56"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
@@ -58,22 +63,27 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "blindShot": {
-      "levelDates": {"0": "2026-09-11 21:56:33"},
+    "playOneYear": {
+      "levelDates": {"0": "2026-10-14 05:06:50"},
       "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
+      "levelAwardReceived": {"0": "NOT_RECEIVED"}
     },
     "snookerCumulateScore": {
       "levelDates": {
         "0": "2026-09-11 07:59:34",
         "1": "2026-09-13 05:39:05"
       },
-      "completions": 3047,
+      "completions": 8463,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
         "2": "NOT_COMPLETED"
       }
+    },
+    "blindShot": {
+      "levelDates": {"0": "2026-09-11 21:56:33"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
     },
     "snookerRankedChampion": {
       "levelDates": {"0": "2026-09-15 07:08:51"},
@@ -81,10 +91,10 @@
       "levelAwardReceived": {"0": "RECEIVED"}
     },
     "trainTravel": {
-      "levelDates": {},
-      "completions": 8,
+      "levelDates": {"0": "2026-10-14 05:05:27"},
+      "completions": 16,
       "levelAwardReceived": {
-        "0": "NOT_COMPLETED",
+        "0": "NOT_RECEIVED",
         "1": "NOT_COMPLETED",
         "2": "NOT_COMPLETED"
       }
@@ -109,12 +119,20 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
+    "snookerBreak100": {
+      "levelDates": {"0": "2026-11-02 22:05:40"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "NOT_RECEIVED"}
+    },
     "airTravel": {
-      "levelDates": {"0": "2026-09-13 05:45:19"},
-      "completions": 34,
+      "levelDates": {
+        "0": "2026-09-13 05:45:19",
+        "1": "2026-11-24 06:15:44"
+      },
+      "completions": 55,
       "levelAwardReceived": {
         "0": "RECEIVED",
-        "1": "NOT_COMPLETED",
+        "1": "NOT_RECEIVED",
         "2": "NOT_COMPLETED"
       }
     },
@@ -125,7 +143,7 @@
     },
     "positioningMaster": {
       "levelDates": {"0": "2026-09-11 07:44:01"},
-      "completions": 21,
+      "completions": 36,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
     "cebCumulativeClear": {
@@ -133,7 +151,7 @@
         "0": "2026-09-22 07:37:22",
         "1": "2026-09-22 08:22:25"
       },
-      "completions": 11,
+      "completions": 13,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -145,8 +163,33 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
+    "snookerBreak100Big": {
+      "levelDates": {"0": "2026-11-25 08:08:21"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "NOT_RECEIVED"}
+    },
     "solveSnookerSuccessPot": {
       "levelDates": {"0": "2026-09-11 21:44:35"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
+    "oneRoundTour": {
+      "levelDates": {"0": "2026-09-15 01:11:24"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
+    "winAllMatches": {
+      "levelDates": {"0": "2026-09-11 19:27:58"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
+    "snookerBreak50": {
+      "levelDates": {"0": "2026-09-12 05:43:34"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
+    "cueBallPot": {
+      "levelDates": {"0": "2026-09-11 08:07:40"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
@@ -159,23 +202,8 @@
         "2": "NOT_COMPLETED"
       }
     },
-    "winAllMatches": {
-      "levelDates": {"0": "2026-09-11 19:27:58"},
-      "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
-    },
-    "snookerBreak50": {
-      "levelDates": {"0": "2026-09-12 05:43:34"},
-      "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
-    },
-    "oneRoundTour": {
-      "levelDates": {"0": "2026-09-15 01:11:24"},
-      "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
-    },
-    "cueBallPot": {
-      "levelDates": {"0": "2026-09-11 08:07:40"},
+    "remainOneMustLose": {
+      "levelDates": {"0": "2026-09-15 07:14:01"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
@@ -184,20 +212,15 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "remainOneMustLose": {
-      "levelDates": {"0": "2026-09-15 07:14:01"},
+    "bigHeart": {
+      "levelDates": {},
       "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
+      "levelAwardReceived": {"0": "NOT_COMPLETED"}
     },
     "finalStageFinalFrameWin": {
       "levelDates": {"0": "2026-09-11 22:16:37"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
-    },
-    "bigHeart": {
-      "levelDates": {},
-      "completions": 1,
-      "levelAwardReceived": {"0": "NOT_COMPLETED"}
     },
     "keyBallFail": {
       "levelDates": {"0": "2026-09-11 07:46:32"},
@@ -215,29 +238,23 @@
       "levelAwardReceived": {"0": "RECEIVED"}
     },
     "uniqueDefeat": {"collection": {
-      "Mou Moumou": {
-        "levelDates": {"0": "2026-09-11 07:36:29"},
+      "Brown": {
+        "levelDates": {"0": "2026-11-02 22:37:27"},
         "completions": 1,
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
-        "key": "Mou Moumou"
+        "key": "Brown"
       },
       "Tou zi e": {
         "levelDates": {"0": "2026-09-11 07:48:09"},
-        "completions": 2,
+        "completions": 3,
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
         "key": "Tou zi e"
       },
       "Tang Chunxiao": {
         "levelDates": {"0": "2026-09-15 19:43:12"},
-        "completions": 1,
-        "levelAwardReceived": {"0": "NOT_COMPLETED"},
-        "key": "Tang Chunxiao"
-      },
-      "Fat Guy": {
-        "levelDates": {"0": "2026-09-22 08:29:14"},
         "completions": 2,
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
-        "key": "Fat Guy"
+        "key": "Tang Chunxiao"
       },
       "Wang ming": {
         "levelDates": {"0": "2026-09-22 08:47:28"},
@@ -251,15 +268,9 @@
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
         "key": "Zheng Yubo"
       },
-      "Numb Spicy Chicken": {
-        "levelDates": {"0": "2026-09-15 07:08:51"},
-        "completions": 1,
-        "levelAwardReceived": {"0": "NOT_COMPLETED"},
-        "key": "Numb Spicy Chicken"
-      },
       "Glass Heart": {
         "levelDates": {"0": "2026-09-11 17:47:39"},
-        "completions": 1,
+        "completions": 2,
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
         "key": "Glass Heart"
       },
@@ -269,23 +280,101 @@
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
         "key": "Mark Allen"
       },
-      "Give Emperor": {
-        "levelDates": {"0": "2026-09-14 10:21:40"},
-        "completions": 1,
-        "levelAwardReceived": {"0": "NOT_COMPLETED"},
-        "key": "Give Emperor"
-      },
       "Selby": {
         "levelDates": {"0": "2026-09-22 07:41:41"},
-        "completions": 1,
+        "completions": 2,
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
         "key": "Selby"
+      },
+      "Noob": {
+        "levelDates": {"0": "2026-11-23 06:54:42"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Noob"
+      },
+      "Karen Wilson": {
+        "levelDates": {"0": "2026-11-02 22:17:05"},
+        "completions": 2,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Karen Wilson"
       },
       "Zhao Xintong": {
         "levelDates": {"0": "2026-09-11 18:07:13"},
         "completions": 2,
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
         "key": "Zhao Xintong"
+      },
+      "Neil Robertson": {
+        "levelDates": {"0": "2026-09-25 07:21:17"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Neil Robertson"
+      },
+      "Stephen Maguire": {
+        "levelDates": {"0": "2026-11-03 18:13:17"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Stephen Maguire"
+      },
+      "John Wizard": {
+        "levelDates": {"0": "2026-09-25 08:13:53"},
+        "completions": 2,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "John Wizard"
+      },
+      "Mou Moumou": {
+        "levelDates": {"0": "2026-09-11 07:36:29"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Mou Moumou"
+      },
+      "Stuart Bingham": {
+        "levelDates": {"0": "2026-11-19 23:50:11"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Stuart Bingham"
+      },
+      "Matthew Stevens": {
+        "levelDates": {"0": "2026-10-13 16:51:28"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Matthew Stevens"
+      },
+      "Fat Guy": {
+        "levelDates": {"0": "2026-09-22 08:29:14"},
+        "completions": 2,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Fat Guy"
+      },
+      "Ding Junhui": {
+        "levelDates": {"0": "2026-11-21 00:33:17"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Ding Junhui"
+      },
+      "Numb Spicy Chicken": {
+        "levelDates": {"0": "2026-09-15 07:08:51"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Numb Spicy Chicken"
+      },
+      "Give Emperor": {
+        "levelDates": {"0": "2026-09-14 10:21:40"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Give Emperor"
+      },
+      "Wang Sinuo": {
+        "levelDates": {"0": "2026-11-24 06:12:43"},
+        "completions": 1,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "Wang Sinuo"
+      },
+      "O_Sullivan": {
+        "levelDates": {"0": "2026-11-02 18:52:31"},
+        "completions": 2,
+        "levelAwardReceived": {"0": "NOT_COMPLETED"},
+        "key": "O_Sullivan"
       },
       "Chu Bingjie": {
         "levelDates": {"0": "2026-09-11 22:16:37"},
@@ -298,30 +387,19 @@
         "completions": 1,
         "levelAwardReceived": {"0": "NOT_COMPLETED"},
         "key": "Luca Brecel"
-      },
-      "Neil Robertson": {
-        "levelDates": {"0": "2026-09-25 07:21:17"},
-        "completions": 1,
-        "levelAwardReceived": {"0": "NOT_COMPLETED"},
-        "key": "Neil Robertson"
-      },
-      "John Wizard": {
-        "levelDates": {"0": "2026-09-25 08:13:53"},
-        "completions": 1,
-        "levelAwardReceived": {"0": "NOT_COMPLETED"},
-        "key": "John Wizard"
       }
     }},
     "doublePot": {
       "levelDates": {
         "0": "2026-09-11 08:07:18",
-        "1": "2026-09-16 01:13:08"
+        "1": "2026-09-16 01:13:08",
+        "2": "2026-11-21 03:25:13"
       },
-      "completions": 13,
+      "completions": 35,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
-        "2": "NOT_COMPLETED"
+        "2": "NOT_RECEIVED"
       }
     },
     "mainOfTournaments": {
@@ -329,7 +407,7 @@
         "0": "2026-09-13 05:43:50",
         "1": "2026-09-22 08:29:14"
       },
-      "completions": 11,
+      "completions": 20,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -341,21 +419,26 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
+    "finalFrame": {
+      "levelDates": {"0": "2026-09-11 22:12:11"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
     "saveMoney": {
       "levelDates": {
         "0": "2026-09-11 22:16:37",
         "1": "2026-09-15 00:51:46",
         "2": "2026-09-15 00:51:46"
       },
-      "completions": 494910,
+      "completions": 672643,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
         "2": "RECEIVED"
       }
     },
-    "finalFrame": {
-      "levelDates": {"0": "2026-09-11 22:12:11"},
+    "continuousLongPot": {
+      "levelDates": {"0": "2026-09-13 00:36:37"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
@@ -364,37 +447,27 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "firstClassTravel": {
-      "levelDates": {"0": "2026-09-23 02:55:46"},
-      "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
-    },
     "rentHouse": {
       "levelDates": {"0": "2026-09-12 00:14:30"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "continuousLongPot": {
-      "levelDates": {"0": "2026-09-13 00:36:37"},
-      "completions": 1,
-      "levelAwardReceived": {"0": "RECEIVED"}
-    },
-    "champion": {
-      "levelDates": {"0": "2026-09-11 22:16:37"},
+    "firstClassTravel": {
+      "levelDates": {"0": "2026-09-23 02:55:46"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
     "defeatUniqueOpponentsCeb": {
       "levelDates": {"0": "2026-09-22 07:41:41"},
-      "completions": 7,
+      "completions": 9,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "NOT_COMPLETED",
         "2": "NOT_COMPLETED"
       }
     },
-    "lostAllMatches": {
-      "levelDates": {"0": "2026-09-11 19:04:56"},
+    "champion": {
+      "levelDates": {"0": "2026-09-11 22:16:37"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
@@ -403,9 +476,14 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
+    "lostAllMatches": {
+      "levelDates": {"0": "2026-09-11 19:04:56"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
     "snookerBreakPot": {
       "levelDates": {"0": "2026-09-15 06:26:46"},
-      "completions": 1,
+      "completions": 2,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
     "frameNoAttack": {
@@ -423,7 +501,7 @@
         "0": "2026-09-13 05:43:50",
         "1": "2026-09-17 00:43:15"
       },
-      "completions": 13,
+      "completions": 22,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -446,11 +524,14 @@
       "levelAwardReceived": {"0": "RECEIVED"}
     },
     "passPot": {
-      "levelDates": {"0": "2026-09-11 17:22:00"},
-      "completions": 9,
+      "levelDates": {
+        "0": "2026-09-11 17:22:00",
+        "1": "2026-10-13 16:47:12"
+      },
+      "completions": 17,
       "levelAwardReceived": {
         "0": "RECEIVED",
-        "1": "NOT_COMPLETED",
+        "1": "NOT_RECEIVED",
         "2": "NOT_COMPLETED"
       }
     },
@@ -464,7 +545,7 @@
         "0": "2026-09-11 17:32:01",
         "1": "2026-09-15 00:20:09"
       },
-      "completions": 65,
+      "completions": 159,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -481,22 +562,28 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "potABall": {
-      "levelDates": {"0": "2026-09-11 07:26:13"},
-      "completions": 1,
-      "levelAwardReceived": {"0": "NOT_RECEIVED"}
-    },
     "champEarnCumulative": {
       "levelDates": {
         "0": "2026-09-11 22:16:37",
-        "1": "2026-09-22 08:29:14"
+        "1": "2026-09-22 08:29:14",
+        "2": "2026-11-22 06:17:48"
       },
-      "completions": 684000,
+      "completions": 1122000,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
-        "2": "NOT_COMPLETED"
+        "2": "NOT_RECEIVED"
       }
+    },
+    "potABall": {
+      "levelDates": {"0": "2026-09-11 07:26:13"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "RECEIVED"}
+    },
+    "snookerTop16": {
+      "levelDates": {"0": "2026-11-02 22:17:05"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "NOT_RECEIVED"}
     },
     "missedShot": {
       "levelDates": {"0": "2026-09-11 07:48:07"},
@@ -505,7 +592,7 @@
     },
     "snookerBigPowerBreak": {
       "levelDates": {"0": "2026-09-13 06:00:59"},
-      "completions": 11,
+      "completions": 12,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
     "potTwoLegal": {
@@ -516,24 +603,30 @@
     "winFrames": {
       "levelDates": {
         "0": "2026-09-11 17:31:22",
-        "1": "2026-09-11 22:07:41"
+        "1": "2026-09-11 22:07:41",
+        "2": "2026-11-04 04:37:30"
       },
-      "completions": 79,
+      "completions": 145,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
-        "2": "NOT_COMPLETED"
+        "2": "NOT_RECEIVED"
       }
+    },
+    "winFramesNormalDifficulty": {
+      "levelDates": {"0": "2026-09-11 07:36:29"},
+      "completions": 145,
+      "levelAwardReceived": {"0": "RECEIVED"}
     },
     "miscued": {
       "levelDates": {"0": "2026-09-11 07:46:24"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "winFramesNormalDifficulty": {
-      "levelDates": {"0": "2026-09-11 07:36:29"},
-      "completions": 79,
-      "levelAwardReceived": {"0": "RECEIVED"}
+    "bestFour": {
+      "levelDates": {"0": "2026-10-14 05:04:32"},
+      "completions": 1,
+      "levelAwardReceived": {"0": "NOT_RECEIVED"}
     },
     "cumulativeLongPots1": {
       "levelDates": {
@@ -541,7 +634,7 @@
         "1": "2026-09-11 17:57:22",
         "2": "2026-09-14 23:48:17"
       },
-      "completions": 206,
+      "completions": 406,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -553,13 +646,13 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "getInvited": {
-      "levelDates": {"0": "2026-09-11 19:19:36"},
+    "blackBattle": {
+      "levelDates": {"0": "2026-09-15 07:07:05"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "blackBattle": {
-      "levelDates": {"0": "2026-09-15 07:07:05"},
+    "getInvited": {
+      "levelDates": {"0": "2026-09-11 19:19:36"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
@@ -569,11 +662,24 @@
         "1": "2026-09-11 07:54:09",
         "2": "2026-09-14 23:46:33"
       },
-      "completions": 1194,
+      "completions": 2756,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
         "2": "RECEIVED"
+      }
+    },
+    "defeatUniqueOpponentsSnooker": {
+      "levelDates": {
+        "0": "2026-09-11 18:07:13",
+        "1": "2026-09-14 23:56:35",
+        "2": "2026-11-19 23:50:11"
+      },
+      "completions": 31,
+      "levelAwardReceived": {
+        "0": "RECEIVED",
+        "1": "RECEIVED",
+        "2": "NOT_RECEIVED"
       }
     },
     "buyHouses": {
@@ -582,18 +688,6 @@
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "NOT_COMPLETED",
-        "2": "NOT_COMPLETED"
-      }
-    },
-    "defeatUniqueOpponentsSnooker": {
-      "levelDates": {
-        "0": "2026-09-11 18:07:13",
-        "1": "2026-09-14 23:56:35"
-      },
-      "completions": 16,
-      "levelAwardReceived": {
-        "0": "RECEIVED",
-        "1": "RECEIVED",
         "2": "NOT_COMPLETED"
       }
     },
@@ -617,22 +711,23 @@
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
     },
-    "potBallsRest": {
-      "levelDates": {
-        "0": "2026-09-11 07:51:45",
-        "1": "2026-09-14 23:42:53"
-      },
-      "completions": 49,
-      "levelAwardReceived": {
-        "0": "RECEIVED",
-        "1": "RECEIVED",
-        "2": "NOT_COMPLETED"
-      }
-    },
     "defeatSameOpponentContinuousSnooker": {
       "levelDates": {"0": "2026-09-13 00:38:05"},
       "completions": 1,
       "levelAwardReceived": {"0": "RECEIVED"}
+    },
+    "potBallsRest": {
+      "levelDates": {
+        "0": "2026-09-11 07:51:45",
+        "1": "2026-09-14 23:42:53",
+        "2": "2026-11-19 23:47:04"
+      },
+      "completions": 149,
+      "levelAwardReceived": {
+        "0": "RECEIVED",
+        "1": "RECEIVED",
+        "2": "NOT_RECEIVED"
+      }
     },
     "defeatByChampion": {
       "levelDates": {"0": "2026-09-15 00:51:46"},
@@ -649,7 +744,7 @@
         "0": "2026-09-11 08:09:03",
         "1": "2026-09-12 05:45:30"
       },
-      "completions": 26,
+      "completions": 48,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -661,7 +756,7 @@
         "0": "2026-09-11 17:24:44",
         "1": "2026-09-16 01:08:31"
       },
-      "completions": 6,
+      "completions": 12,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "RECEIVED",
@@ -670,7 +765,7 @@
     },
     "travel": {
       "levelDates": {"0": "2026-09-11 07:24:44"},
-      "completions": 24,
+      "completions": 39,
       "levelAwardReceived": {
         "0": "RECEIVED",
         "1": "NOT_COMPLETED",
@@ -695,5 +790,5 @@
       }
     }
   },
-  "checksum": "BCDFDD5E1DC2D3CEF582CDA3DA666B20"
+  "checksum": "8F760DB4DA5FEAAF0BFB2312072A3F1B"
 }

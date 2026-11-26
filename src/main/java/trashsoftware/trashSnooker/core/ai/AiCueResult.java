@@ -13,7 +13,7 @@ import java.util.Random;
 
 public class AiCueResult {
 
-    public static final double DEFAULT_AI_PRECISION = 1.4;
+    public static final double DEFAULT_AI_PRECISION = 1.8;
     public static final double AI_PRECISION_MULTIPLIER = 11500.0;
 //    public static final double DEFAULT_AI_PRECISION = 1.0;
     protected static double aiPrecisionFactor = DEFAULT_AI_PRECISION;  // 越大，大家越准
@@ -149,8 +149,8 @@ public class AiCueResult {
         double maxPrecision = 100.0;
         double mistakeFactor = 0.0;
         if (mistake > igp.getPlayerPerson().getAiPlayStyle().stability) {
-            maxPrecision = person.getPrecisionPercentage() * 0.9;
-            mistakeFactor = random.nextBoolean() ? -0.6 : 0.6;
+            maxPrecision = person.getPrecisionPercentage() * 0.92;
+            mistakeFactor = random.nextBoolean() ? -0.5 : 0.5;
             System.out.println("Mistake");
         }
 
@@ -199,10 +199,10 @@ public class AiCueResult {
                 }
                 case DOUBLE_POT -> {
                     double fixedOffset = (105 - attackPrecision) * 0.1 / Math.pow(person.getLongPrecision(), 2);  // 类似视线误差这种
-                    yield fixedOffset + (105 - doublePrecision) * 0.1;
+                    yield fixedOffset + (105 - doublePrecision) * 0.2;
                 }
                 case DEFENSE -> (105 - defensePrecision) * 0.25;  // 防守为0的可能会歪一整颗球的半径
-                case SOLVE -> (105 - solvePrecision) * 0.25;
+                case SOLVE -> (105 - solvePrecision) * 0.5;
                 case BREAK -> (105 - Math.max(attackPrecision, defensePrecision)) * 0.25;
                 case PASS_POT -> 25;  // 没做
             };
@@ -328,7 +328,7 @@ public class AiCueResult {
                     defensePrecision)) / precisionFactor;
             distanceToAimPoint = 2000;  // 这无所谓
         } else if (cueType == CueType.SOLVE) {
-            sd = (101 - person.getSolving()) / precisionFactor * 5.0;
+            sd = (101 - person.getSolving()) / precisionFactor * 10.0;
             double[] cushionPos = choice.wp.getWhiteFirstCushionPos();
             distanceToAimPoint = Math.hypot(whiteOrigPos[0] - cushionPos[0], whiteOrigPos[1] - cushionPos[1]);
 //            System.out.println("Solving sd: " + sd);
@@ -344,7 +344,7 @@ public class AiCueResult {
         sd = regulateErrorByDistance(sd, distanceToAimPoint);
         System.out.println("SD after: " + sd + ", dt is: " + distanceToAimPoint);
         
-        final double initSd = sd;
+//        final double initSd = sd;
 
 //        double handSdMul = PlayerPerson.HandBody.getSdOfHand(getHandSkill());
         double handSdMul = 1.0;

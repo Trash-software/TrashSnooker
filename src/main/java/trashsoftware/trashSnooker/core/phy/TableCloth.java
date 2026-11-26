@@ -7,7 +7,7 @@ import trashsoftware.trashSnooker.util.Util;
 
 public class TableCloth {
 
-    public static final double RANDOM_ERROR_FACTOR = 1.0 / 1.2;
+    public static final double RANDOM_ERROR_FACTOR = 1.0 / 1.5;
     public static final double FIXED_ERROR_FACTOR = 1.0 / 60.0;
     public static final double SLIP_ACCELERATE_EFFICIENCY = 0.35;
 

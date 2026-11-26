@@ -299,18 +299,18 @@ public class GameValues implements Cloneable {
             }
         }
 
-        double[] probHole = null;
+        Pocket probPocket = null;
         if (y < table.topCornerHoleAreaDownY) {
-            if (x < table.leftCornerHoleAreaRightX) probHole = table.topLeft.fallCenter;  // 左上底袋
+            if (x < table.leftCornerHoleAreaRightX) probPocket = table.topLeft;  // 左上底袋
             else if (x >= table.rightCornerHoleAreaLeftX)
-                probHole = table.topRight.fallCenter;  // 右上底袋
+                probPocket = table.topRight;  // 右上底袋
         } else if (y >= table.botCornerHoleAreaUpY) {
-            if (x < table.leftCornerHoleAreaRightX) probHole = table.botLeft.fallCenter;  // 左下底袋
+            if (x < table.leftCornerHoleAreaRightX) probPocket = table.botLeft;  // 左下底袋
             else if (x >= table.rightCornerHoleAreaLeftX)
-                probHole = table.botRight.fallCenter;  // 右下底袋
+                probPocket = table.botRight;  // 右下底袋
         }
 
-        if (probHole != null) {
+        if (probPocket != null) {
             for (int i = 0; i < table.allCornerLines.length; ++i) {
                 Cushion.CushionLine line = table.allCornerLines[i];
 

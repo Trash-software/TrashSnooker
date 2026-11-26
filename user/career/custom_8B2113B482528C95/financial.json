@@ -1,12 +1,15 @@
 {
   "financial": {
     "temporalRecord": {
-      "currentTemporalFeesStart": "2023/11/16",
-      "moneyBefore": 400634,
-      "items": {}
+      "currentTemporalFeesStart": "2024/8/14",
+      "moneyBefore": 656634,
+      "items": {
+        "living": 17,
+        "hotel": 0
+      }
     },
     "remFreePerks": 0,
-    "money": 400634,
+    "money": 656617,
     "invoices": [
       {
         "inGameDate": "2023/2/27",
@@ -3420,13 +3423,2056 @@
         "type": "achievementAward",
         "moneyEarn": 200,
         "timestamp": "2026-09-25 08:14:43"
+      },
+      {
+        "item": "POT_A_BALL",
+        "inGameDate": "2023/11/16",
+        "level": 0,
+        "moneyBefore": 400634,
+        "moneyAfter": 400834,
+        "type": "achievementAward",
+        "moneyEarn": 200,
+        "timestamp": "2026-10-13 16:51:58"
+      },
+      {
+        "item": "primeTipMedium:custom_8B2113B482528C95-834",
+        "itemType": "tip",
+        "inGameDate": "2023/11/17",
+        "moneyBefore": 400739,
+        "moneyCost": 80,
+        "moneyAfter": 400659,
+        "type": "purchase",
+        "timestamp": "2026-10-14 04:33:15"
+      },
+      {
+        "inGameDate": "2023/11/18",
+        "year": 2023,
+        "moneyBefore": 400564,
+        "match": "united_kingdom_champ",
+        "moneyAfter": 439957,
+        "type": "championshipEarn",
+        "items": {"TOP_4": {
+          "actual": 39393,
+          "raw": 50000
+        }},
+        "timestamp": "2026-10-14 05:04:32"
+      },
+      {
+        "dateOnTicket": "2023/11/18",
+        "inGameDate": "2023/11/18",
+        "moneyBefore": 439957,
+        "moneyAfter": 438197,
+        "type": "travelTicket",
+        "items": [
+          {
+            "routeId": "SHF-YRK+T",
+            "departureCityId": "York",
+            "seatClass": "FIRST",
+            "payedPrice": 80
+          },
+          {
+            "routeId": "LON-SHF+T",
+            "departureCityId": "Sheffield",
+            "seatClass": "FIRST",
+            "payedPrice": 180
+          },
+          {
+            "routeId": "LHR-SPC",
+            "departureCityId": "London",
+            "seatClass": "FIRST",
+            "payedPrice": 1000
+          },
+          {
+            "routeId": "SPC-CGP",
+            "departureCityId": "Spacecity",
+            "seatClass": "FIRST",
+            "payedPrice": 500
+          }
+        ],
+        "timestamp": "2026-10-14 05:05:22"
+      },
+      {
+        "inGameDate": "2023/11/18",
+        "durationBegin": "2023/11/17",
+        "moneyBefore": 400739,
+        "moneyAfter": 438197,
+        "cityId": "York",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 27,
+          "hotel": 68
+        },
+        "timestamp": "2026-10-14 05:05:22"
+      },
+      {
+        "inGameDate": "2023/11/19",
+        "perkUsed": 6,
+        "freePerkUsed": 0,
+        "moneyBefore": 438197,
+        "moneyCost": 3400,
+        "moneyAfter": 434797,
+        "ability": {
+          "powerControl-RIGHT": [
+            81.54906232161066,
+            84.56361583559638
+          ],
+          "spinControl-REST": [
+            52.79209505086395,
+            52.79209505086395
+          ],
+          "normalPower-RIGHT": [
+            74.41414724889891,
+            74.41414724889891
+          ],
+          "cuePrecision-REST": [
+            45.435385710167964,
+            45.435385710167964
+          ],
+          "powerControl-REST": [
+            57.11542787453254,
+            57.11542787453254
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            54.30416721201755,
+            54.30416721201755
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            80.19481392594219,
+            80.19481392594219
+          ],
+          "spin-RIGHT": [
+            82.2100873778096,
+            85.17281652738933
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            56.525963674090534,
+            56.525963674090534
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            78.19636224147354,
+            81.47376744174201
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-10-14 05:05:41"
+      },
+      {
+        "inGameDate": "2023/11/19",
+        "perkUsed": 4,
+        "freePerkUsed": 0,
+        "moneyBefore": 434797,
+        "moneyCost": 1200,
+        "moneyAfter": 433597,
+        "ability": {
+          "powerControl-RIGHT": [
+            84.56361583559638,
+            84.56361583559638
+          ],
+          "spinControl-REST": [
+            52.79209505086395,
+            55.48041124882939
+          ],
+          "normalPower-RIGHT": [
+            74.41414724889891,
+            74.41414724889891
+          ],
+          "cuePrecision-REST": [
+            45.435385710167964,
+            45.435385710167964
+          ],
+          "powerControl-REST": [
+            57.11542787453254,
+            62.04557832916919
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            54.30416721201755,
+            54.30416721201755
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            80.19481392594219,
+            80.19481392594219
+          ],
+          "spin-RIGHT": [
+            85.17281652738933,
+            85.17281652738933
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            56.525963674090534,
+            59.06492512712691
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            81.47376744174201,
+            81.47376744174201
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-10-14 05:05:54"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2023/12/1",
+        "moneyBefore": 433421,
+        "moneyCost": 440,
+        "moneyAfter": 432981,
+        "type": "houseRent",
+        "timestamp": "2026-10-14 05:06:06"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/1/1",
+        "moneyBefore": 432485,
+        "moneyCost": 440,
+        "moneyAfter": 432045,
+        "type": "houseRent",
+        "timestamp": "2026-10-14 05:06:26"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/2/1",
+        "moneyBefore": 431549,
+        "moneyCost": 440,
+        "moneyAfter": 431109,
+        "type": "houseRent",
+        "timestamp": "2026-10-14 05:07:07"
+      },
+      {
+        "inGameDate": "2024/2/21",
+        "durationBegin": "2023/11/19",
+        "moneyBefore": 438197,
+        "moneyAfter": 430773,
+        "cityId": "Catgivepower",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 1504,
+          "hotel": 0
+        },
+        "timestamp": "2026-10-14 05:07:26"
+      },
+      {
+        "dateOnTicket": "2024/2/21",
+        "inGameDate": "2024/2/21",
+        "moneyBefore": 430773,
+        "moneyAfter": 430458,
+        "type": "travelTicket",
+        "items": [
+          {
+            "routeId": "SPC-CGP",
+            "departureCityId": "Catgivepower",
+            "seatClass": "ECONOMY",
+            "payedPrice": 90
+          },
+          {
+            "routeId": "LHR-SPC",
+            "departureCityId": "Spacecity",
+            "seatClass": "ECONOMY",
+            "payedPrice": 160
+          },
+          {
+            "routeId": "LON-LEI+T",
+            "departureCityId": "London",
+            "seatClass": "ECONOMY",
+            "payedPrice": 40
+          },
+          {
+            "routeId": "LEI-BHM+T",
+            "departureCityId": "Leicester",
+            "seatClass": "ECONOMY",
+            "payedPrice": 25
+          }
+        ],
+        "timestamp": "2026-10-14 05:07:26"
+      },
+      {
+        "inGameDate": "2024/2/22",
+        "moneyBefore": 430458,
+        "match": "custom_8B2113B482528C95+2024+professional_champ",
+        "moneyAfter": 430458,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 0
+        }],
+        "timestamp": "2026-10-14 05:07:35"
+      },
+      {
+        "item": "primeTipMedium:custom_8B2113B482528C95-835",
+        "itemType": "tip",
+        "inGameDate": "2024/2/25",
+        "moneyBefore": 430194,
+        "moneyCost": 80,
+        "moneyAfter": 430114,
+        "type": "purchase",
+        "timestamp": "2026-11-02 21:44:07"
+      },
+      {
+        "inGameDate": "2024/2/25",
+        "year": 2024,
+        "moneyBefore": 430114,
+        "match": "professional_champ",
+        "moneyAfter": 523882,
+        "type": "championshipEarn",
+        "items": {"CHAMPION": {
+          "actual": 93768,
+          "raw": 125000
+        }},
+        "timestamp": "2026-11-02 22:17:04"
+      },
+      {
+        "dateOnTicket": "2024/2/25",
+        "inGameDate": "2024/2/25",
+        "moneyBefore": 523882,
+        "moneyAfter": 522167,
+        "type": "travelTicket",
+        "items": [
+          {
+            "routeId": "LEI-BHM+T",
+            "departureCityId": "Birmingham",
+            "seatClass": "FIRST",
+            "payedPrice": 85
+          },
+          {
+            "routeId": "LON-LEI+T",
+            "departureCityId": "Leicester",
+            "seatClass": "FIRST",
+            "payedPrice": 130
+          },
+          {
+            "routeId": "LHR-SPC",
+            "departureCityId": "London",
+            "seatClass": "FIRST",
+            "payedPrice": 1000
+          },
+          {
+            "routeId": "SPC-CGP",
+            "departureCityId": "Spacecity",
+            "seatClass": "FIRST",
+            "payedPrice": 500
+          }
+        ],
+        "timestamp": "2026-11-02 22:17:31"
+      },
+      {
+        "inGameDate": "2024/2/25",
+        "durationBegin": "2024/2/25",
+        "moneyBefore": 430194,
+        "moneyAfter": 522167,
+        "cityId": "Birmingham",
+        "type": "cumulativeFees",
+        "items": {},
+        "timestamp": "2026-11-02 22:17:31"
+      },
+      {
+        "inGameDate": "2024/2/26",
+        "perkUsed": 10,
+        "freePerkUsed": 0,
+        "moneyBefore": 522167,
+        "moneyCost": 3000,
+        "moneyAfter": 519167,
+        "ability": {
+          "powerControl-RIGHT": [
+            84.56361583559638,
+            84.56361583559638
+          ],
+          "spinControl-REST": [
+            55.48041124882939,
+            60.53874700692117
+          ],
+          "normalPower-RIGHT": [
+            74.41414724889891,
+            74.41414724889891
+          ],
+          "cuePrecision-REST": [
+            45.435385710167964,
+            51.281251470490794
+          ],
+          "powerControl-REST": [
+            62.04557832916919,
+            66.58920498816232
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            54.30416721201755,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            80.19481392594219,
+            80.19481392594219
+          ],
+          "spin-RIGHT": [
+            85.17281652738933,
+            85.17281652738933
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            59.06492512712691,
+            63.84223499716016
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            81.47376744174201,
+            81.47376744174201
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-02 22:17:47"
+      },
+      {
+        "inGameDate": "2024/2/26",
+        "durationBegin": "2024/2/26",
+        "moneyBefore": 522167,
+        "moneyAfter": 519167,
+        "cityId": "Catgivepower",
+        "type": "cumulativeFees",
+        "items": {},
+        "timestamp": "2026-11-02 22:17:51"
+      },
+      {
+        "dateOnTicket": "2024/2/26",
+        "inGameDate": "2024/2/26",
+        "moneyBefore": 519167,
+        "moneyAfter": 519082,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "DGP-CGP",
+          "departureCityId": "Catgivepower",
+          "seatClass": "ECONOMY",
+          "payedPrice": 85
+        }],
+        "timestamp": "2026-11-02 22:17:51"
+      },
+      {
+        "inGameDate": "2024/2/27",
+        "moneyBefore": 519082,
+        "match": "custom_8B2113B482528C95+2024+dog_give_power_open",
+        "moneyAfter": 518582,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 500
+        }],
+        "timestamp": "2026-11-02 22:17:55"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/3/1",
+        "moneyBefore": 518430,
+        "moneyCost": 440,
+        "moneyAfter": 517990,
+        "type": "houseRent",
+        "timestamp": "2026-11-03 18:34:23"
+      },
+      {
+        "inGameDate": "2024/3/1",
+        "year": 2024,
+        "moneyBefore": 517914,
+        "match": "dog_give_power_open",
+        "moneyAfter": 522164,
+        "type": "championshipEarn",
+        "items": {"TOP_16": {
+          "actual": 4250,
+          "raw": 5000
+        }},
+        "timestamp": "2026-11-03 18:34:23"
+      },
+      {
+        "inGameDate": "2024/3/9",
+        "durationBegin": "2024/3/2",
+        "moneyBefore": 522088,
+        "moneyAfter": 521480,
+        "cityId": "Doggivepower",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 184,
+          "hotel": 424
+        },
+        "timestamp": "2026-11-04 03:58:06"
+      },
+      {
+        "dateOnTicket": "2024/3/9",
+        "inGameDate": "2024/3/9",
+        "moneyBefore": 521480,
+        "moneyAfter": 521395,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "DGP-CGP",
+          "departureCityId": "Doggivepower",
+          "seatClass": "ECONOMY",
+          "payedPrice": 85
+        }],
+        "timestamp": "2026-11-04 03:58:06"
+      },
+      {
+        "inGameDate": "2024/3/10",
+        "moneyBefore": 521395,
+        "match": "custom_8B2113B482528C95+2024+cat_give_power_champ",
+        "moneyAfter": 520895,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 500
+        }],
+        "timestamp": "2026-11-04 03:58:07"
+      },
+      {
+        "item": "primeTipMedium:custom_8B2113B482528C95-836",
+        "itemType": "tip",
+        "inGameDate": "2024/3/12",
+        "moneyBefore": 520863,
+        "moneyCost": 80,
+        "moneyAfter": 520783,
+        "type": "purchase",
+        "timestamp": "2026-11-04 05:37:48"
+      },
+      {
+        "inGameDate": "2024/3/13",
+        "year": 2024,
+        "moneyBefore": 520767,
+        "match": "cat_give_power_champ",
+        "moneyAfter": 543355,
+        "type": "championshipEarn",
+        "items": {"TOP_4": {
+          "actual": 22588,
+          "raw": 30000
+        }},
+        "timestamp": "2026-11-04 05:42:42"
+      },
+      {
+        "inGameDate": "2024/3/13",
+        "perkUsed": 3,
+        "freePerkUsed": 0,
+        "moneyBefore": 543355,
+        "moneyCost": 1750,
+        "moneyAfter": 541605,
+        "ability": {
+          "powerControl-RIGHT": [
+            84.56361583559638,
+            84.56361583559638
+          ],
+          "spinControl-REST": [
+            60.53874700692117,
+            60.53874700692117
+          ],
+          "normalPower-RIGHT": [
+            74.41414724889891,
+            76.28529841396498
+          ],
+          "cuePrecision-REST": [
+            51.281251470490794,
+            51.281251470490794
+          ],
+          "powerControl-REST": [
+            66.58920498816232,
+            66.58920498816232
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            80.19481392594219,
+            80.19481392594219
+          ],
+          "spin-RIGHT": [
+            85.17281652738933,
+            87.26244753574596
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            63.84223499716016,
+            63.84223499716016
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            81.47376744174201,
+            83.7853413952375
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-04 05:46:57"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/4/1",
+        "moneyBefore": 541317,
+        "moneyCost": 440,
+        "moneyAfter": 540877,
+        "type": "houseRent",
+        "timestamp": "2026-11-04 05:47:22"
+      },
+      {
+        "inGameDate": "2024/4/16",
+        "durationBegin": "2024/3/13",
+        "moneyBefore": 543355,
+        "moneyAfter": 540621,
+        "cityId": "Catgivepower",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 544,
+          "hotel": 0
+        },
+        "timestamp": "2026-11-04 05:47:28"
+      },
+      {
+        "dateOnTicket": "2024/4/16",
+        "inGameDate": "2024/4/16",
+        "moneyBefore": 540621,
+        "moneyAfter": 540316,
+        "type": "travelTicket",
+        "items": [
+          {
+            "routeId": "SPC-CGP",
+            "departureCityId": "Catgivepower",
+            "seatClass": "ECONOMY",
+            "payedPrice": 90
+          },
+          {
+            "routeId": "LHR-SPC",
+            "departureCityId": "Spacecity",
+            "seatClass": "ECONOMY",
+            "payedPrice": 160
+          },
+          {
+            "routeId": "LON-SHF+T",
+            "departureCityId": "London",
+            "seatClass": "ECONOMY",
+            "payedPrice": 55
+          }
+        ],
+        "timestamp": "2026-11-04 05:47:28"
+      },
+      {
+        "item": 13,
+        "inGameDate": "2024/4/17",
+        "moneyBefore": 540316,
+        "match": "custom_8B2113B482528C95+2024+world_champ",
+        "moneyAfter": 540516,
+        "type": "invitation",
+        "moneyEarn": 200,
+        "timestamp": "2026-11-04 05:47:36"
+      },
+      {
+        "inGameDate": "2024/4/17",
+        "moneyBefore": 540516,
+        "match": "custom_8B2113B482528C95+2024+world_champ",
+        "moneyAfter": 540316,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 200
+        }],
+        "timestamp": "2026-11-04 05:47:36"
+      },
+      {
+        "item": "primeTipMedium:custom_8B2113B482528C95-837",
+        "itemType": "tip",
+        "inGameDate": "2024/4/24",
+        "moneyBefore": 539784,
+        "moneyCost": 80,
+        "moneyAfter": 539704,
+        "type": "purchase",
+        "timestamp": "2026-11-20 03:20:41"
+      },
+      {
+        "item": "primeTipMedium:custom_8B2113B482528C95-838",
+        "itemType": "tip",
+        "inGameDate": "2024/4/26",
+        "moneyBefore": 539552,
+        "moneyCost": 80,
+        "moneyAfter": 539472,
+        "type": "purchase",
+        "timestamp": "2026-11-22 05:16:33"
+      },
+      {
+        "inGameDate": "2024/4/26",
+        "year": 2024,
+        "moneyBefore": 539472,
+        "match": "world_champ",
+        "moneyAfter": 672643,
+        "type": "championshipEarn",
+        "items": {"SECOND_PLACE": {
+          "actual": 133171,
+          "raw": 200000
+        }},
+        "timestamp": "2026-11-22 06:17:48"
+      },
+      {
+        "dateOnTicket": "2024/4/26",
+        "inGameDate": "2024/4/26",
+        "moneyBefore": 672643,
+        "moneyAfter": 664713,
+        "type": "travelTicket",
+        "items": [
+          {
+            "routeId": "LON-SHF+T",
+            "departureCityId": "Sheffield",
+            "seatClass": "FIRST",
+            "payedPrice": 180
+          },
+          {
+            "routeId": "LHR-PEK",
+            "departureCityId": "London",
+            "seatClass": "FIRST",
+            "payedPrice": 7000
+          },
+          {
+            "routeId": "PEK-CKG",
+            "departureCityId": "Beijing",
+            "seatClass": "FIRST",
+            "payedPrice": 750
+          }
+        ],
+        "timestamp": "2026-11-22 06:18:20"
+      },
+      {
+        "inGameDate": "2024/4/26",
+        "durationBegin": "2024/4/26",
+        "moneyBefore": 539552,
+        "moneyAfter": 664713,
+        "cityId": "Sheffield",
+        "type": "cumulativeFees",
+        "items": {},
+        "timestamp": "2026-11-22 06:18:20"
+      },
+      {
+        "inGameDate": "2024/4/27",
+        "perkUsed": 9,
+        "freePerkUsed": 0,
+        "moneyBefore": 664713,
+        "moneyCost": 7250,
+        "moneyAfter": 657463,
+        "ability": {
+          "powerControl-RIGHT": [
+            84.56361583559638,
+            90.56710629519299
+          ],
+          "spinControl-REST": [
+            60.53874700692117,
+            60.53874700692117
+          ],
+          "normalPower-RIGHT": [
+            76.28529841396498,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            51.281251470490794,
+            51.281251470490794
+          ],
+          "powerControl-REST": [
+            66.58920498816232,
+            66.58920498816232
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            80.19481392594219,
+            82.58312509038565
+          ],
+          "spin-RIGHT": [
+            87.26244753574596,
+            91.07309864258514
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            63.84223499716016,
+            63.84223499716016
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            83.7853413952375,
+            88.00072765683184
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-22 06:18:51"
+      },
+      {
+        "inGameDate": "2024/4/27",
+        "perkUsed": 2,
+        "freePerkUsed": 0,
+        "moneyBefore": 657463,
+        "moneyCost": 1950,
+        "moneyAfter": 655513,
+        "ability": {
+          "powerControl-RIGHT": [
+            90.56710629519299,
+            90.56710629519299
+          ],
+          "spinControl-REST": [
+            60.53874700692117,
+            60.53874700692117
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            51.281251470490794,
+            51.281251470490794
+          ],
+          "powerControl-REST": [
+            66.58920498816232,
+            66.58920498816232
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            82.58312509038565,
+            82.58312509038565
+          ],
+          "spin-RIGHT": [
+            91.07309864258514,
+            91.07309864258514
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            63.84223499716016,
+            63.84223499716016
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            88.00072765683184,
+            91.72544295757662
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-22 06:19:07"
+      },
+      {
+        "inGameDate": "2024/4/30",
+        "durationBegin": "2024/4/27",
+        "moneyBefore": 664713,
+        "moneyAfter": 655462,
+        "cityId": "Chongqing",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 51,
+          "hotel": 0
+        },
+        "timestamp": "2026-11-22 06:19:13"
+      },
+      {
+        "dateOnTicket": "2024/4/30",
+        "inGameDate": "2024/4/30",
+        "moneyBefore": 655462,
+        "moneyAfter": 655372,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "WUH-CKG",
+          "departureCityId": "Chongqing",
+          "seatClass": "ECONOMY",
+          "payedPrice": 90
+        }],
+        "timestamp": "2026-11-22 06:19:13"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/5/1",
+        "moneyBefore": 655372,
+        "moneyCost": 440,
+        "moneyAfter": 654932,
+        "type": "houseRent",
+        "timestamp": "2026-11-22 06:19:13"
+      },
+      {
+        "item": 7,
+        "inGameDate": "2024/5/1",
+        "moneyBefore": 654932,
+        "match": "custom_8B2113B482528C95+2024+eight_noob_open",
+        "moneyAfter": 655132,
+        "type": "invitation",
+        "moneyEarn": 200,
+        "timestamp": "2026-11-22 06:19:20"
+      },
+      {
+        "inGameDate": "2024/5/1",
+        "moneyBefore": 655132,
+        "match": "custom_8B2113B482528C95+2024+eight_noob_open",
+        "moneyAfter": 654932,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 200
+        }],
+        "timestamp": "2026-11-22 06:19:20"
+      },
+      {
+        "inGameDate": "2024/5/4",
+        "year": 2024,
+        "moneyBefore": 654764,
+        "match": "eight_noob_open",
+        "moneyAfter": 656702,
+        "type": "championshipEarn",
+        "items": {"TOP_32": {
+          "actual": 1938,
+          "raw": 2500
+        }},
+        "timestamp": "2026-11-23 06:54:47"
+      },
+      {
+        "inGameDate": "2024/5/11",
+        "durationBegin": "2024/5/1",
+        "moneyBefore": 654932,
+        "moneyAfter": 656310,
+        "cityId": "Wuhan",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 180,
+          "hotel": 380
+        },
+        "timestamp": "2026-11-23 06:55:02"
+      },
+      {
+        "dateOnTicket": "2024/5/11",
+        "inGameDate": "2024/5/11",
+        "moneyBefore": 656310,
+        "moneyAfter": 656215,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "CAN-WUH",
+          "departureCityId": "Wuhan",
+          "seatClass": "ECONOMY",
+          "payedPrice": 95
+        }],
+        "timestamp": "2026-11-23 06:55:02"
+      },
+      {
+        "inGameDate": "2024/5/12",
+        "moneyBefore": 656215,
+        "match": "custom_8B2113B482528C95+2024+womens_world_champ",
+        "moneyAfter": 656015,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 200
+        }],
+        "timestamp": "2026-11-23 06:55:04"
+      },
+      {
+        "item": "primeTipMedium:custom_8B2113B482528C95-839",
+        "itemType": "tip",
+        "inGameDate": "2024/5/16",
+        "moneyBefore": 655595,
+        "moneyCost": 80,
+        "moneyAfter": 655515,
+        "type": "purchase",
+        "timestamp": "2026-11-24 05:58:26"
+      },
+      {
+        "inGameDate": "2024/5/16",
+        "year": 2024,
+        "moneyBefore": 655515,
+        "match": "womens_world_champ",
+        "moneyAfter": 666365,
+        "type": "championshipEarn",
+        "items": {
+          "CHAMPION": {
+            "actual": 9300,
+            "raw": 12000
+          },
+          "BEST_SINGLE": {
+            "actual": 1550,
+            "raw": 2000
+          }
+        },
+        "timestamp": "2026-11-24 06:12:43"
+      },
+      {
+        "dateOnTicket": "2024/5/16",
+        "inGameDate": "2024/5/16",
+        "moneyBefore": 666365,
+        "moneyAfter": 666255,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "CAN-CKG",
+          "departureCityId": "Guangzhou",
+          "seatClass": "ECONOMY",
+          "payedPrice": 110
+        }],
+        "timestamp": "2026-11-24 06:14:43"
+      },
+      {
+        "inGameDate": "2024/5/16",
+        "durationBegin": "2024/5/16",
+        "moneyBefore": 655595,
+        "moneyAfter": 666255,
+        "cityId": "Guangzhou",
+        "type": "cumulativeFees",
+        "items": {},
+        "timestamp": "2026-11-24 06:14:43"
+      },
+      {
+        "inGameDate": "2024/5/17",
+        "perkUsed": 6,
+        "freePerkUsed": 0,
+        "moneyBefore": 666255,
+        "moneyCost": 6750,
+        "moneyAfter": 659505,
+        "ability": {
+          "powerControl-RIGHT": [
+            90.56710629519299,
+            93.99309512243252
+          ],
+          "spinControl-REST": [
+            60.53874700692117,
+            60.53874700692117
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            51.281251470490794,
+            51.281251470490794
+          ],
+          "powerControl-REST": [
+            66.58920498816232,
+            66.58920498816232
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            82.58312509038565,
+            84.8281375849625
+          ],
+          "spin-RIGHT": [
+            91.07309864258514,
+            92.80871272403003
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            63.84223499716016,
+            63.84223499716016
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            91.72544295757662,
+            95.0166013973147
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-24 06:14:55"
+      },
+      {
+        "inGameDate": "2024/5/17",
+        "perkUsed": 2,
+        "freePerkUsed": 0,
+        "moneyBefore": 659505,
+        "moneyCost": 1600,
+        "moneyAfter": 657905,
+        "ability": {
+          "powerControl-RIGHT": [
+            93.99309512243252,
+            93.99309512243252
+          ],
+          "spinControl-REST": [
+            60.53874700692117,
+            60.53874700692117
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            51.281251470490794,
+            51.281251470490794
+          ],
+          "powerControl-REST": [
+            66.58920498816232,
+            66.58920498816232
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            84.8281375849625,
+            88.92214237007286
+          ],
+          "spin-RIGHT": [
+            92.80871272403003,
+            92.80871272403003
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            63.84223499716016,
+            63.84223499716016
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            95.0166013973147,
+            95.0166013973147
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-24 06:15:06"
+      },
+      {
+        "inGameDate": "2024/5/17",
+        "perkUsed": 4,
+        "freePerkUsed": 0,
+        "moneyBefore": 657905,
+        "moneyCost": 1200,
+        "moneyAfter": 656705,
+        "ability": {
+          "powerControl-RIGHT": [
+            93.99309512243252,
+            93.99309512243252
+          ],
+          "spinControl-REST": [
+            60.53874700692117,
+            64.1064221865059
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            51.281251470490794,
+            55.40437638226135
+          ],
+          "powerControl-REST": [
+            66.58920498816232,
+            69.79385268887258
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            88.92214237007286,
+            88.92214237007286
+          ],
+          "spin-RIGHT": [
+            92.80871272403003,
+            92.80871272403003
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            63.84223499716016,
+            67.21170089733056
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            95.0166013973147,
+            95.0166013973147
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-24 06:15:17"
+      },
+      {
+        "inGameDate": "2024/5/17",
+        "perkUsed": 1,
+        "freePerkUsed": 0,
+        "moneyBefore": 656705,
+        "moneyCost": 300,
+        "moneyAfter": 656405,
+        "ability": {
+          "powerControl-RIGHT": [
+            93.99309512243252,
+            93.99309512243252
+          ],
+          "spinControl-REST": [
+            64.1064221865059,
+            67.46003685531554
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            55.40437638226135,
+            55.40437638226135
+          ],
+          "powerControl-REST": [
+            69.79385268887258,
+            69.79385268887258
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            56.66995250259538
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            88.92214237007286,
+            88.92214237007286
+          ],
+          "spin-RIGHT": [
+            92.80871272403003,
+            92.80871272403003
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            67.21170089733056,
+            67.21170089733056
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            95.0166013973147,
+            95.0166013973147
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-24 06:15:21"
+      },
+      {
+        "inGameDate": "2024/5/17",
+        "perkUsed": 1,
+        "freePerkUsed": 0,
+        "moneyBefore": 656405,
+        "moneyCost": 300,
+        "moneyAfter": 656105,
+        "ability": {
+          "powerControl-RIGHT": [
+            93.99309512243252,
+            93.99309512243252
+          ],
+          "spinControl-REST": [
+            67.46003685531554,
+            67.46003685531554
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            55.40437638226135,
+            55.40437638226135
+          ],
+          "powerControl-REST": [
+            69.79385268887258,
+            69.79385268887258
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            56.66995250259538,
+            58.338555352439656
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            88.92214237007286,
+            88.92214237007286
+          ],
+          "spin-RIGHT": [
+            92.80871272403003,
+            92.80871272403003
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            67.21170089733056,
+            67.21170089733056
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            95.0166013973147,
+            95.0166013973147
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-24 06:15:26"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/6/1",
+        "moneyBefore": 655867,
+        "moneyCost": 440,
+        "moneyAfter": 655427,
+        "type": "houseRent",
+        "timestamp": "2026-11-24 06:15:37"
+      },
+      {
+        "inGameDate": "2024/6/17",
+        "durationBegin": "2024/5/17",
+        "moneyBefore": 666255,
+        "moneyAfter": 655138,
+        "cityId": "Chongqing",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 527,
+          "hotel": 0
+        },
+        "timestamp": "2026-11-24 06:15:44"
+      },
+      {
+        "dateOnTicket": "2024/6/17",
+        "inGameDate": "2024/6/17",
+        "moneyBefore": 655138,
+        "moneyAfter": 655058,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "XIY-CKG",
+          "departureCityId": "Chongqing",
+          "seatClass": "ECONOMY",
+          "payedPrice": 80
+        }],
+        "timestamp": "2026-11-24 06:15:44"
+      },
+      {
+        "item": 7,
+        "inGameDate": "2024/6/18",
+        "moneyBefore": 655058,
+        "match": "custom_8B2113B482528C95+2024+eight_master_tour_xian",
+        "moneyAfter": 655258,
+        "type": "invitation",
+        "moneyEarn": 200,
+        "timestamp": "2026-11-24 06:15:47"
+      },
+      {
+        "inGameDate": "2024/6/18",
+        "moneyBefore": 655258,
+        "match": "custom_8B2113B482528C95+2024+eight_master_tour_xian",
+        "moneyAfter": 655058,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 200
+        }],
+        "timestamp": "2026-11-24 06:15:47"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "year": 2024,
+        "moneyBefore": 654936,
+        "match": "eight_master_tour_xian",
+        "moneyAfter": 661911,
+        "type": "championshipEarn",
+        "items": {"TOP_8": {
+          "actual": 6975,
+          "raw": 9000
+        }},
+        "timestamp": "2026-11-24 07:36:00"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "pool-half-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {"clearance": {
+          "actual": 0,
+          "raw": 0
+        }},
+        "timestamp": "2026-11-24 07:37:09"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "pool-full-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {"clearance": {
+          "actual": 0,
+          "raw": 0
+        }},
+        "timestamp": "2026-11-24 07:38:07"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "pool-half-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {"clearance": {
+          "actual": 0,
+          "raw": 0
+        }},
+        "timestamp": "2026-11-24 07:38:36"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "pool-full-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:39:01"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "pool-full-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:39:26"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "pool-full-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {"clearance": {
+          "actual": 0,
+          "raw": 0
+        }},
+        "timestamp": "2026-11-24 07:42:06"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-half-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {"clearance": {
+          "actual": 0,
+          "raw": 0
+        }},
+        "timestamp": "2026-11-24 07:42:51"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-half-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {"clearance": {
+          "actual": 0,
+          "raw": 0
+        }},
+        "timestamp": "2026-11-24 07:43:16"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-full-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:43:43"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-full-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:44:07"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-full-ordered-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:44:43"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-full-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:44:58"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-full-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:45:22"
+      },
+      {
+        "inGameDate": "2024/6/20",
+        "moneyBefore": 661911,
+        "match": "chinese-eight-full-regular",
+        "moneyAfter": 661911,
+        "type": "challengeEarn",
+        "items": {},
+        "timestamp": "2026-11-24 07:45:41"
+      },
+      {
+        "dateOnTicket": "2024/6/29",
+        "inGameDate": "2024/6/29",
+        "moneyBefore": 661362,
+        "moneyAfter": 660942,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "XIY-CKG",
+          "departureCityId": "Xi'an",
+          "seatClass": "FIRST",
+          "payedPrice": 420
+        }],
+        "timestamp": "2026-11-25 00:58:17"
+      },
+      {
+        "inGameDate": "2024/6/29",
+        "durationBegin": "2024/6/20",
+        "moneyBefore": 661911,
+        "moneyAfter": 660942,
+        "cityId": "Xi'an",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 171,
+          "hotel": 378
+        },
+        "timestamp": "2026-11-25 00:58:17"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/7/1",
+        "moneyBefore": 660942,
+        "moneyCost": 440,
+        "moneyAfter": 660502,
+        "type": "houseRent",
+        "timestamp": "2026-11-25 00:58:21"
+      },
+      {
+        "inGameDate": "2024/7/27",
+        "durationBegin": "2024/6/30",
+        "moneyBefore": 660942,
+        "moneyAfter": 660043,
+        "cityId": "Chongqing",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 459,
+          "hotel": 0
+        },
+        "timestamp": "2026-11-25 00:58:36"
+      },
+      {
+        "dateOnTicket": "2024/7/27",
+        "inGameDate": "2024/7/27",
+        "moneyBefore": 660043,
+        "moneyAfter": 659243,
+        "type": "travelTicket",
+        "items": [
+          {
+            "routeId": "CKG-CGP",
+            "departureCityId": "Chongqing",
+            "seatClass": "ECONOMY",
+            "payedPrice": 710
+          },
+          {
+            "routeId": "SPC-CGP",
+            "departureCityId": "Catgivepower",
+            "seatClass": "ECONOMY",
+            "payedPrice": 90
+          }
+        ],
+        "timestamp": "2026-11-25 00:58:36"
+      },
+      {
+        "item": 4,
+        "inGameDate": "2024/7/28",
+        "moneyBefore": 659243,
+        "match": "custom_8B2113B482528C95+2024+space_grand_prix",
+        "moneyAfter": 659743,
+        "type": "invitation",
+        "moneyEarn": 500,
+        "timestamp": "2026-11-25 00:58:39"
+      },
+      {
+        "inGameDate": "2024/7/28",
+        "moneyBefore": 659743,
+        "match": "custom_8B2113B482528C95+2024+space_grand_prix",
+        "moneyAfter": 659243,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 500
+        }],
+        "timestamp": "2026-11-25 00:58:39"
+      },
+      {
+        "item": "residence-Catgivepower:custom_8B2113B482528C95-201",
+        "inGameDate": "2024/8/1",
+        "moneyBefore": 658928,
+        "moneyCost": 440,
+        "moneyAfter": 658488,
+        "type": "houseRent",
+        "timestamp": "2026-11-25 01:08:54"
+      },
+      {
+        "inGameDate": "2024/8/1",
+        "year": 2024,
+        "moneyBefore": 658383,
+        "match": "space_grand_prix",
+        "moneyAfter": 660821,
+        "type": "championshipEarn",
+        "items": {"TOP_32": {
+          "actual": 2438,
+          "raw": 2500
+        }},
+        "timestamp": "2026-11-25 01:08:54"
+      },
+      {
+        "dateOnTicket": "2024/8/1",
+        "inGameDate": "2024/8/1",
+        "moneyBefore": 660821,
+        "moneyAfter": 660321,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "SPC-CGP",
+          "departureCityId": "Spacecity",
+          "seatClass": "FIRST",
+          "payedPrice": 500
+        }],
+        "timestamp": "2026-11-25 01:09:30"
+      },
+      {
+        "inGameDate": "2024/8/1",
+        "durationBegin": "2024/7/28",
+        "moneyBefore": 659243,
+        "moneyAfter": 660321,
+        "cityId": "Spacecity",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 120,
+          "hotel": 300
+        },
+        "timestamp": "2026-11-25 01:09:30"
+      },
+      {
+        "inGameDate": "2024/8/2",
+        "perkUsed": 1,
+        "freePerkUsed": 0,
+        "moneyBefore": 660321,
+        "moneyCost": 1600,
+        "moneyAfter": 658721,
+        "ability": {
+          "powerControl-RIGHT": [
+            93.99309512243252,
+            95.55350941508657
+          ],
+          "spinControl-REST": [
+            67.46003685531554,
+            67.46003685531554
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            55.40437638226135,
+            55.40437638226135
+          ],
+          "powerControl-REST": [
+            69.79385268887258,
+            69.79385268887258
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            58.338555352439656,
+            58.338555352439656
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            88.92214237007286,
+            88.92214237007286
+          ],
+          "spin-RIGHT": [
+            92.80871272403003,
+            92.80871272403003
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            67.21170089733056,
+            67.21170089733056
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            95.0166013973147,
+            95.0166013973147
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-25 01:09:37"
+      },
+      {
+        "inGameDate": "2024/8/2",
+        "perkUsed": 3,
+        "freePerkUsed": 0,
+        "moneyBefore": 658721,
+        "moneyCost": 1000,
+        "moneyAfter": 657721,
+        "ability": {
+          "powerControl-RIGHT": [
+            95.55350941508657,
+            95.55350941508657
+          ],
+          "spinControl-REST": [
+            67.46003685531554,
+            70.61243464399661
+          ],
+          "normalPower-RIGHT": [
+            78.04418050912709,
+            78.04418050912709
+          ],
+          "cuePrecision-REST": [
+            55.40437638226135,
+            59.28011379932567
+          ],
+          "powerControl-REST": [
+            69.79385268887258,
+            72.80622152754022
+          ],
+          "spin-LEFT": [
+            38.34732354370534,
+            38.34732354370534
+          ],
+          "normalPower-REST": [
+            58.338555352439656,
+            58.338555352439656
+          ],
+          "cuePrecision-LEFT": [
+            41.71669884552155,
+            41.71669884552155
+          ],
+          "cuePrecision-RIGHT": [
+            88.92214237007286,
+            88.92214237007286
+          ],
+          "spin-RIGHT": [
+            92.80871272403003,
+            92.80871272403003
+          ],
+          "normalPower-LEFT": [
+            35.4967743392064,
+            35.4967743392064
+          ],
+          "spin-REST": [
+            67.21170089733056,
+            67.21170089733056
+          ],
+          "spinControl-LEFT": [
+            40.28028479966251,
+            40.28028479966251
+          ],
+          "aiming": [
+            77.40822486752177,
+            77.40822486752177
+          ],
+          "powerControl-LEFT": [
+            39.08949939125874,
+            39.08949939125874
+          ],
+          "spinControl-RIGHT": [
+            95.0166013973147,
+            95.0166013973147
+          ]
+        },
+        "type": "upgrade",
+        "timestamp": "2026-11-25 01:09:43"
+      },
+      {
+        "inGameDate": "2024/8/12",
+        "durationBegin": "2024/8/2",
+        "moneyBefore": 660321,
+        "moneyAfter": 657561,
+        "cityId": "Catgivepower",
+        "type": "cumulativeFees",
+        "items": {
+          "living": 160,
+          "hotel": 0
+        },
+        "timestamp": "2026-11-25 01:10:04"
+      },
+      {
+        "dateOnTicket": "2024/8/12",
+        "inGameDate": "2024/8/12",
+        "moneyBefore": 657561,
+        "moneyAfter": 656851,
+        "type": "travelTicket",
+        "items": [{
+          "routeId": "CKG-CGP",
+          "departureCityId": "Catgivepower",
+          "seatClass": "ECONOMY",
+          "payedPrice": 710
+        }],
+        "timestamp": "2026-11-25 01:10:04"
+      },
+      {
+        "inGameDate": "2024/8/13",
+        "moneyBefore": 656851,
+        "match": "custom_8B2113B482528C95+2024+chongqing_open",
+        "moneyAfter": 656651,
+        "type": "participation",
+        "items": [{
+          "item": "registry",
+          "moneyCost": 200
+        }],
+        "timestamp": "2026-11-25 01:10:05"
       }
     ],
-    "level": 22,
-    "expInThisLevel": 176,
+    "level": 33,
+    "expInThisLevel": 306,
     "availPerks": 0,
-    "totalPerks": 72,
-    "totalExp": 5220
+    "totalPerks": 124,
+    "totalExp": 13730
   },
-  "checksum": "81E5502FCFCA6334A00ED97C0C3E7D16"
+  "checksum": "DBB20C376450BBF4AEDC927B9BCB12D1"
 }

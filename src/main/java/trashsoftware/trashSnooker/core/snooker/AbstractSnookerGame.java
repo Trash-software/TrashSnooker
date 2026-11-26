@@ -1304,16 +1304,28 @@ public abstract class AbstractSnookerGame<T extends AbstractSnookerTable>
         }
         if (ahead <= remaining && aheadAfter > remainingAfter) {
             // 打进目标球超分，延分不算
+            if (isOnMaximum) {
+                if (printPlayStage) System.out.println("This ball over score, but going for 147!");
+                return GamePlayStage.OTHER_KEY_BALL;
+            }
             if (printPlayStage) System.out.println("This ball over score!");
             return GamePlayStage.THIS_BALL_WIN;
         }
         if (targetValue != 7 &&
                 aheadAfter <= remainingAfter &&
                 aheadAfter2 > remainingAfter2) {
+            if (isOnMaximum) {
+                if (printPlayStage) System.out.println("Prepared to over score, but going for 147!");
+                return GamePlayStage.OTHER_KEY_BALL;
+            }
             if (printPlayStage) System.out.println("Prepared to over score!");
             return GamePlayStage.NEXT_BALL_WIN;
         }
         if (ahead >= remaining && ahead - remaining < 15) {
+            if (isOnMaximum) {
+                if (printPlayStage) System.out.println("Close to win! Way on 147");
+                return GamePlayStage.NORMAL;
+            }
             if (printPlayStage) System.out.println("Close to win!");
             return GamePlayStage.ENHANCE_WIN;
         }
